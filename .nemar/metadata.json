@@ -2,8 +2,8 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "Bimodal EEG–fNIRS Dataset for Objective Auditory Assessment Using ASSR-like and Frequent–Rare Cortical Auditory Paradigms",
-  "description": "A bimodal EEG–fNIRS dataset for objective auditory assessment, collected from 39 participants during ASSR-like and frequent–rare cortical auditory paradigms plus rest. This BIDS-NIRS copy contains 232 raw continuous-wave SNIRF recordings acquired with an Artinis OctaMon system at 760 and 850 nm and 50 Hz sampling, with long- and short-separation channels over bilateral frontal cortex. The EEG recordings are not included in this copy.",
-  "methods_description": "fNIRS was recorded with an Artinis OctaMon (OxySoft 3.2.72) at 50 Hz using 8 LED sources and 2 detectors in two frontal groups (left and right). Wavelengths were 760 and 850 nm, with 35 mm long-separation and 10 mm short-separation channels. Tasks were ASSR-like blocks of 15 s, a frequent–rare auditory paradigm, and rest. Conversion to BIDS-NIRS preserved all raw SNIRF signal samples.",
+  "description": "A bimodal EEG–fNIRS dataset for objective auditory assessment, recorded from 39 participants during ASSR-like and frequent–rare cortical auditory paradigms and a resting condition. This NEMAR copy provides the 232 fNIRS recordings (16 channels, 50 Hz, Artinis OctaMon, 760/850 nm) converted to BIDS-NIRS with SNIRF files, preserving all raw continuous-wave signal samples. The data support research on intensity-dependent cortical auditory evoked responses.",
+  "methods_description": "fNIRS was recorded with an Artinis OctaMon system (OxySoft) at 50 Hz using 8 LED sources and 2 detectors over left and right frontal regions. Both long-separation (35 mm) and short-separation (10 mm) channels were recorded at 760 and 850 nm. Tasks were ASSR-like blocks of 15 s, a frequent–rare auditory paradigm, and rest.",
   "license": "CC-BY-4.0",
   "dataset_type": "raw",
   "authors": {
@@ -31,16 +31,24 @@
       "term": "EEG"
     },
     {
-      "term": "auditory evoked potentials"
+      "term": "Evoked Potentials, Auditory",
+      "subject_scheme": "MeSH"
+    },
+    {
+      "term": "Spectroscopy, Near-Infrared",
+      "subject_scheme": "MeSH"
     },
     {
       "term": "auditory steady-state response"
     },
     {
-      "term": "auditory assessment"
+      "term": "frequent-rare paradigm"
     },
     {
-      "term": "frequent-rare paradigm"
+      "term": "hearing assessment"
+    },
+    {
+      "term": "BIDS-NIRS"
     }
   ],
   "related_identifiers": [
@@ -62,7 +70,7 @@
     {
       "identifier": "10.1109/JBHI.2026.3665889",
       "identifier_type": "DOI",
-      "relation_type": "References"
+      "relation_type": "IsDescribedBy"
     }
   ],
   "resource_type_general": "Dataset",
@@ -84,5 +92,5 @@
     ".txt",
     ".yml"
   ],
-  "source_hash": "039b3057ca86dd110ae3a9d078b5a861039214afc2e7ccec5452f06a8ec43c83"
+  "source_hash": "739bd4c8f6dad324cbef89e6a23fc49089a550e76b8f7e22428f0a5c46199bf0"
 }
