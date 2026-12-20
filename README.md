@@ -25,7 +25,7 @@ Castañeda Gonzalez, Jhon Jairo, De Silva, Anjula, Bakhshayesh, Hanieh, Tan, Tel
 
 ## At a glance
 
-- 39 participant(s); 464 SNIRF recording(s); task(s): assr, freqrare, rest; device (sidecar): Artinis Medical Systems OctaMon; sampling 50.0 Hz (all raw SNIRF signal samples preserved unchanged; details in Conversion below).
+- 39 participant(s); 232 SNIRF recording(s); 16 channels per recording; task(s): assr, freqrare, rest; device (sidecar): Artinis Medical Systems OctaMon; sampling 50.0 Hz (all raw SNIRF signal samples preserved unchanged; details in Conversion below).
 
 ## Contents of this copy
 
@@ -44,7 +44,7 @@ Castañeda Gonzalez, Jhon Jairo, De Silva, Anjula, Bakhshayesh, Hanieh, Tan, Tel
 ## Conversion
 
 - SNIRF files were copied object by object (signals, time, probe, stimuli and auxiliary groups unchanged). Only /nirs/metaDataTags was rewritten: SubjectID set to the BIDS label, MeasurementDate reduced to year-month-01 (or set to unknown when the tag held no date), and tags outside a technical allow-list (units, manufacturer, model, software version, measurement time of day) dropped.
-- Subject labels: plain source codes are kept; other source codes (names, initials, dates in folder names) are replaced by p###. Plain numeric source subject codes (`01`..`39`) are preserved directly as BIDS subject labels (`sub-01`..`sub-39`); `omitted historical file (sourcedata subject_map.tsv)` is omitted.
+- Subject labels: plain source codes are kept; other source codes (names, initials, dates in folder names) are replaced by p###. Plain numeric source subject codes (`01`..`39`) are preserved directly as BIDS subject labels (`sub-01`..`sub-39`); no separate subject-code crosswalk table is included.
 - No signal was filtered, resampled, cropped or rescaled. The conversion was checked by re-reading every output SNIRF and comparing samples, time vector and channel list with the source file (all equal), and by counting events independently in the source.
 - 232 of 232 converted files open with mne.io.read_raw_snirf (MNE-Python).
 
@@ -98,7 +98,7 @@ Acquisition facts that the recording files do not state, with where each value c
 ## Paper and verification
 
 - Repository record: Castañeda Gonzalez, Jhon Jairo (first author) (2026). Bimodal EEG–fNIRS Dataset for Objective Auditory Assessment Using ASSR-like and Frequent–Rare Cortical Auditory Paradigms. https://doi.org/10.25917/tvw4-am97
-- Association with this dataset: no-paper (data statement: Research Data Australia landing page (k 0) and the dataset record with its readme (k 9); no article / deposit ReferencesAndLinks https://doi.org [...]; N: 39 participants / deposit 39 sub-* folders, 232 recordings; task: ASSR-like tones, frequent-rare tones, resting state / deposit TaskName assr, freqrare, rest; authors: Castañeda Gonzalez JJ et al. / deposit same authors).
+- Association with this dataset: the Research Data Australia record (doi:10.25917/tvw4-am97) is the dataset repository record and is marked no-paper in the repository-record match because it is not itself a journal article. The companion article is Castañeda et al. (2026), *IEEE Journal of Biomedical and Health Informatics*, doi:10.1109/JBHI.2026.3665889; it provides the publication and ethics context for this dataset. The record and article agree on the 39 participants and the ASSR-like, frequent-rare, and resting-state paradigms represented here.
 - Checked against this deposit at commit 31fd7df72a76 (match in code/paper_match/match.json; every fact with deposit value, paper value, verdict, quote and source/page in code/paper_match/MATCH.md).
 - Copy in this deposit: sourcedata/paper/10.25917_tvw4-am97.txt (CC0; see sourcedata/paper/LICENSE.txt).
 - Agrees (1): participants.n (39).
@@ -115,8 +115,12 @@ Institutional ethics compliance is stated verbatim in the primary open-access pu
 
 - `sub-01/` .. `sub-39/` (`39` subjects): BIDS subject directories holding recording files, sidecar JSONs, channels, events, and montage tables.
 - `participants.tsv`, `participants.json`: Participant metadata for all `39` subjects.
+- `task-assr_events.json`, `task-freqrare_events.json`, `task-rest_events.json`: task-level event metadata.
 - `derivatives/neuralreport/`: 4-file NeuralReport QC summary.
-- `dataset_description.json`, `CHANGES`, `README.md`: Root BIDS metadata.
+- `sourcedata/`: retained source release files, `README`, `LICENCE-source.txt`, `curtin_10.25917_tvw4-am97/`, and `paper/`.
+- `code/`: conversion, processing, paper-match, review, and QC code and reports.
+- `dataset_description.json`, `LICENSE`, `CHANGES`, `README.md`: root dataset metadata and documentation.
+- `.bidsignore`, `.gitattributes`, `.gitignore`, `.github/`, `.nemar/`: repository configuration and workflow metadata.
 
 
 ## Sourcedata contents

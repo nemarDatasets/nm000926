@@ -94,7 +94,7 @@
 ## dataset_description.json
 ```
 {
-  "Name": "Frontal fNIRS during ASSR-like tones, frequent-rare tones and rest (Castañeda Gonzalez et al. 2026)",
+  "Name": "Bimodal EEG–fNIRS Dataset for Objective Auditory Assessment Using ASSR-like and Frequent–Rare Cortical Auditory Paradigms",
   "BIDSVersion": "1.10.0",
   "DatasetType": "raw",
   "License": "CC-BY-4.0",

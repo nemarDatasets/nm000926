@@ -31,7 +31,7 @@
     }
   ],
   "HowToAcknowledge": "Please cite Castañeda Gonzalez, Jhon Jairo, De Silva, Anjula, Bakhshayesh, Hanieh, Tan, Tele, Jayakody, Dona. \"Bimodal EEG–fNIRS Dataset for Objective Auditory Assessment Using ASSR-like and Frequent–Rare Cortical Auditory Paradigms\". https://researchdata.edu.au/bimodal-eegfnirs-dataset-auditory-paradigms/4067385, and this NEMAR deposit.",
-  "Version": "1.0.16",
+  "Version": "1.0.17",
   "EthicsApprovals": [
     "Curtin University / Ear Science Institute Australia institutional approvals (specific HREC protocol number not stated in primary paper or Research Data Australia record). Quoted verbatim from primary open-access publication Castañeda et al. (2026), IEEE J. Biomed. Health Inform., doi:10.1109/JBHI.2026.3665889, Section III, p. 3: \"The dataset complies with ethical standards and institutional approvals.\""
   ]

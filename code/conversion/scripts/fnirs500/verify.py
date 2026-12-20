@@ -20,7 +20,7 @@ import urllib.parse
 import zlib
 
 sys.path.insert(0, os.path.dirname(__file__))
-from common import http, jget, log, Publisher, fnirs_match, ext_of, strip_html, read_jsonl, STATS, WORK, R5  # noqa: E402
+from common import http, jget, log, Publisher, fnirs_match, ext_of, strip_html, read_jsonl, STATS, WORK, DATA_ROOT  # noqa: E402
 
 R = '<WORK_DIR>'
 GROUPS = ['zenodo', 'figshare', 'osf', 'dryad', 'dataverse', 'mendeley', 'openneuro', 'dandi', 'hf', 'physionet',
@@ -99,7 +99,7 @@ def build(out):
         add(norm_id('', ident), 'prevlit', title=row.get('deposit_title') or row.get('paper_title', ''), url=row.get('url', ''),
             paper_titles=[row.get('paper_title', '')])
     # new harvests
-    zrecs = read_jsonl(f'{R5}/zenodo/harvest/records.jsonl') + read_jsonl(f'{R5}/zenodo/harvest/records2.jsonl')
+    zrecs = read_jsonl(f'{DATA_ROOT}/zenodo/harvest/records.jsonl') + read_jsonl(f'{DATA_ROOT}/zenodo/harvest/records2.jsonl')
     for r in zrecs:
         if 'fnirs_ok' not in r:       # partial file published before the harvest's final prefilter
             r['fnirs_ok'] = fnirs_match(r['title'], r['description'], ' '.join(str(k) for k in r.get('keywords') or []))[0]
@@ -109,7 +109,7 @@ def build(out):
                 license=r.get('license'), conceptrecid=r.get('conceptrecid'), access=r.get('access_right'),
                 files=[{'name': f['key'], 'size': f['size'], 'checksum': f['checksum']} for f in r['files']],
                 keywords=r.get('keywords'), related=r.get('related'), creators=r.get('creators'), rtype=r.get('resource_type'))
-    for fn in glob.glob(f'{R5}/harvest/*.records.jsonl'):
+    for fn in glob.glob(f'{DATA_ROOT}/harvest/*.records.jsonl'):
         src = os.path.basename(fn).split('.')[0]
         if src.startswith('figshare'):
             src = 'figshare'
@@ -130,7 +130,7 @@ def build(out):
                 embargo=r.get('embargo') or r.get('is_embargoed'), gated=r.get('gated'), species=r.get('species'),
                 access=r.get('access'), articles=r.get('articles'))
     # GitHub code search (gh, read-only): repos holding fNIRS signal files
-    for fn in glob.glob(f'{R5}/harvest/github_code/*.json'):
+    for fn in glob.glob(f'{DATA_ROOT}/harvest/github_code/*.json'):
         try:
             j = json.load(open(fn))
         except Exception:  # noqa: BLE001
@@ -145,7 +145,7 @@ def build(out):
             if len(c['code_paths']) < 200:
                 c['code_paths'].append(it.get('path'))
     # literature 500 leads (data-availability URLs of OA fNIRS papers)
-    lt = f'{R5}/literature/leads.tsv'
+    lt = f'{DATA_ROOT}/literature/leads.tsv'
     if os.path.exists(lt):
         for row in csv.DictReader(open(lt), delimiter='\t'):
             ident = row.get('identity') or ''

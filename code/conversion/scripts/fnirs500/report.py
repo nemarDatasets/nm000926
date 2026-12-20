@@ -1,6 +1,6 @@
-"""Compose R5/REPORT-tables.md from verified.tsv, summary.json, gold_recall.tsv, manifest and download ledger (offline).
+"""Compose DATA_ROOT/REPORT-tables.md from verified.tsv, summary.json, gold_recall.tsv, manifest and download ledger (offline).
 
-    python3 report.py R5
+    python3 report.py DATA_ROOT
 """
 import collections
 import csv
@@ -10,8 +10,8 @@ import os
 import re
 import sys
 
-R5 = sys.argv[1]
-V = os.path.join(R5, 'verify')
+DATA_ROOT = sys.argv[1]
+V = os.path.join(DATA_ROOT, 'verify')
 rows = list(csv.DictReader(open(os.path.join(V, 'verified.tsv')), delimiter='\t'))
 summ = json.load(open(os.path.join(V, 'summary.json')))
 gold = list(csv.DictReader(open(os.path.join(V, 'gold_recall.tsv')), delimiter='\t'))
@@ -70,13 +70,13 @@ new.sort(key=lambda r: (-(int(r['participants']) if r['participants'].isdigit() 
 for r in new[:40]:
     P(f"| {r['cid']} | {r['title'][:70]} | {r['participants']} | {round(int(r['size_bytes'] or 0) / 1e9, 2)} | {r['license'][:20]} | {r['why'][:60]} |")
 P('')
-man = os.path.join(R5, 'manifests')
+man = os.path.join(DATA_ROOT, 'manifests')
 ms = sorted(glob.glob(os.path.join(man, '*/manifest_summary.json')), key=os.path.getmtime)
 if ms:
     P('## Manifest\n')
     P('```\n' + open(ms[-1]).read() + '\n```\n')
-res = [json.load(open(f)) for f in glob.glob(os.path.join(R5, 'download', 'ledger', '*.result.json'))]
-claims = glob.glob(os.path.join(R5, 'download', 'ledger', '*.claim'))
+res = [json.load(open(f)) for f in glob.glob(os.path.join(DATA_ROOT, 'download', 'ledger', '*.result.json'))]
+claims = glob.glob(os.path.join(DATA_ROOT, 'download', 'ledger', '*.claim'))
 P('## Downloads\n')
 P(f"claimed {len(claims)} datasets ({round(sum(json.load(open(c))['total_bytes'] for c in claims) / 1e12, 3)} TB); "
   f"finished {sum(1 for r in res if r['ok'])} verified-complete, {sum(1 for r in res if not r['ok'])} incomplete; "
@@ -85,5 +85,5 @@ P(f"claimed {len(claims)} datasets ({round(sum(json.load(open(c))['total_bytes']
 bad = [r for r in res if not r['ok']]
 if bad:
     P('Incomplete: ' + '; '.join(f"{r['cid']} ({collections.Counter(x['status'] for x in r['failed']).most_common(3)})" for r in bad[:30]) + '\n')
-open(os.path.join(R5, 'REPORT-tables.md'), 'w').write('\n'.join(out))
+open(os.path.join(DATA_ROOT, 'REPORT-tables.md'), 'w').write('\n'.join(out))
 print('\n'.join(out))

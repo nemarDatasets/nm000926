@@ -1,7 +1,7 @@
 # Plain text of the repository record: Castañeda Gonzalez, Jhon Jairo (first author) (2026). Bimodal EEG–fNIRS Dataset for Objective Auditory Assessment Using ASSR-like and Frequent–Rare Cortical Auditory Paradigms. https://doi.org/10.25917/tvw4-am97
 # Source of this copy: https://api.datacite.org/dois/10.25917%2Ftvw4-am97 (version n/a), retrieved 2026-11-08T15:38:40Z; source sha256 0b3255da105c83ee070b7413da53a9f8992230d916f4309ad631d8aa7f1b1051.
 # Licence of this copy: CC0 (https://creativecommons.org/publicdomain/zero/1.0/); redistribution allowed.
-# Converted to plain text by the facts lane (html). Spans that the privacy screen of this deposit flags (dates, e-mail addresses, phone numbers, identifier labels, pseudonymised codes) are replaced by "[screened]"; the text is otherwise as extracted.
+# Converted to plain text by the evidence workflow (html). Spans that the privacy screen of this deposit flags (dates, e-mail addresses, phone numbers, identifier labels, pseudonymised codes) are replaced by "[screened]"; the text is otherwise as extracted.
 
 ## record
 

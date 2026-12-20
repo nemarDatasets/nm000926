@@ -1,6 +1,6 @@
 """Zenodo harvest -> 'what found what' table for ZENODO-API.md (offline).
 
-    python3 zenodo_report.py R5 > R5/zenodo/harvest/report.md
+    python3 zenodo_report.py DATA_ROOT > DATA_ROOT/zenodo/harvest/report.md
 Per query family: hits, records read, records passing the fNIRS profile, gold records (by record or concept id),
 records not known to the 1103 lane (gold/REJECTED/extra rows), and records that ended VERIFIED_TS.
 """
@@ -13,16 +13,16 @@ import sys
 sys.path.insert(0, os.path.dirname(__file__))
 from common import read_jsonl  # noqa: E402
 
-R5 = sys.argv[1]
+DATA_ROOT = sys.argv[1]
 R = '<WORK_DIR>'
 recs = {}
 for fn in ('records.jsonl', 'records2.jsonl'):
-    for r in read_jsonl(f'{R5}/zenodo/harvest/{fn}'):
+    for r in read_jsonl(f'{DATA_ROOT}/zenodo/harvest/{fn}'):
         if r['id'] in recs:
             recs[r['id']]['queries'] = sorted(set(recs[r['id']]['queries']) | set(r['queries']))
         else:
             recs[r['id']] = r
-qs = read_jsonl(f'{R5}/zenodo/harvest/queries.jsonl') + read_jsonl(f'{R5}/zenodo/harvest/queries2.jsonl')
+qs = read_jsonl(f'{DATA_ROOT}/zenodo/harvest/queries.jsonl') + read_jsonl(f'{DATA_ROOT}/zenodo/harvest/queries2.jsonl')
 from common import fnirs_match  # noqa: E402
 for r in recs.values():
     if 'fnirs_ok' not in r:
@@ -38,7 +38,7 @@ for fn in (f'{R}/gold.tsv', f'{R}/negatives.tsv'):
             if i.strip().startswith('zenodo:'):
                 prev.add(i.strip().split(':')[1])
 ver, cver = {}, {}
-vt = f'{R5}/verify/verified.tsv'
+vt = f'{DATA_ROOT}/verify/verified.tsv'
 if os.path.exists(vt):
     for row in csv.DictReader(open(vt), delimiter='\t'):
         if row['cid'].startswith('zenodo:'):

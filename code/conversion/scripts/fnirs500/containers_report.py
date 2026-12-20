@@ -1,6 +1,6 @@
 """Containers lane report: decisions, class changes vs a baseline classification, download totals, top new datasets.
 
-    python3 containers_report.py R5 BASELINE_TAG NEW_TAG > R5/containers/REPORT.md
+    python3 containers_report.py DATA_ROOT BASELINE_TAG NEW_TAG > DATA_ROOT/containers/REPORT.md
 """
 import collections
 import csv
@@ -9,9 +9,9 @@ import json
 import os
 import sys
 
-R5, BASE, NEW = sys.argv[1], sys.argv[2], sys.argv[3]
-V = os.path.join(R5, 'verify')
-C = os.path.join(R5, 'containers')
+DATA_ROOT, BASE, NEW = sys.argv[1], sys.argv[2], sys.argv[3]
+V = os.path.join(DATA_ROOT, 'verify')
+C = os.path.join(DATA_ROOT, 'containers')
 
 
 def tsv(p):
@@ -23,7 +23,7 @@ new = tsv(os.path.join(V, f'verified-{NEW}.tsv'))
 dec = tsv(os.path.join(C, 'decisions.tsv')) if os.path.exists(os.path.join(C, 'decisions.tsv')) else {}
 sb = json.load(open(os.path.join(V, f'summary-{BASE}.json')))
 sn = json.load(open(os.path.join(V, f'summary-{NEW}.json')))
-extra = {json.loads(x)['cid'] for x in open(os.path.join(R5, 'extra', 'verify', 'candidates.jsonl')) if x.strip()}
+extra = {json.loads(x)['cid'] for x in open(os.path.join(DATA_ROOT, 'extra', 'verify', 'candidates.jsonl')) if x.strip()}
 
 out = []
 P = out.append
@@ -62,7 +62,7 @@ for (a, b), n in tr.most_common():
     P(f'| {a} | {b} | {n} |')
 P('')
 if dec:
-    P('## Container decisions (R5/containers/decisions.tsv)\n')
+    P('## Container decisions (DATA_ROOT/containers/decisions.tsv)\n')
     dc = collections.Counter(r['decision'] for r in dec.values())
     P(', '.join(f'{k} {v}' for k, v in dc.most_common()) + '\n')
     byc = collections.defaultdict(collections.Counter)
@@ -74,7 +74,7 @@ if dec:
     P('')
 # downloads by the containers lane
 tot_b, n_ok, n_bad, lanes = 0, 0, 0, collections.Counter()
-for f in glob.glob(os.path.join(R5, 'download', 'ledger', '*.claim')):
+for f in glob.glob(os.path.join(DATA_ROOT, 'download', 'ledger', '*.claim')):
     try:
         cl = json.load(open(f))
     except Exception:  # noqa: BLE001

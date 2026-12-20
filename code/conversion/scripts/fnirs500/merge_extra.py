@@ -1,6 +1,6 @@
-"""Merge the OpenAlex/Exa/OSF-related lane outputs (R5/extra, subagent b098fd36) into R5/verify (idempotent).
+"""Merge the OpenAlex/Exa/OSF-related lane outputs (DATA_ROOT/extra, worker b098fd36) into DATA_ROOT/verify (idempotent).
 
-    python3 merge_extra.py R5
+    python3 merge_extra.py DATA_ROOT
 
 - verify/candidates.base.jsonl: backup of candidates.jsonl taken the first time this runs.
 - verify/candidates.jsonl = current candidates.jsonl + extra/verify/candidates.jsonl rows whose cid is not present yet
@@ -26,8 +26,8 @@ def atomic_copy(src, dst):
     os.replace(tmp, dst)
 
 
-def merge(r5):
-    v, x = os.path.join(r5, 'verify'), os.path.join(r5, 'extra')
+def merge(DATA_ROOT):
+    v, x = os.path.join(DATA_ROOT, 'verify'), os.path.join(DATA_ROOT, 'extra')
     base = os.path.join(v, 'candidates.base.jsonl')
     if not os.path.exists(base):
         atomic_copy(os.path.join(v, 'candidates.jsonl'), base)

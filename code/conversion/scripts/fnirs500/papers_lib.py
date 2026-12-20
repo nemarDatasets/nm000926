@@ -11,9 +11,9 @@ import re
 import unicodedata
 from difflib import SequenceMatcher
 
-R5 = os.environ.get('R5', '<WORK_DIR>')
-P = os.environ.get('PAPERS_OUT', os.path.join(R5, 'papers'))
-CENSUS = os.path.join(R5, 'census')
+DATA_ROOT = os.environ.get('DATA_ROOT', '<WORK_DIR>')
+P = os.environ.get('PAPERS_OUT', os.path.join(DATA_ROOT, 'papers'))
+CENSUS = os.path.join(DATA_ROOT, 'census')
 
 # DOI prefixes of data repositories (never a paper); OSF preprint servers (10.31234 psyarxiv, 10.31219 osf
 # preprints, 10.31730 ...) are NOT here.

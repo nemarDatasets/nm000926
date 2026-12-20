@@ -1,8 +1,8 @@
 """Review packet for one converted dataset (input to the per-dataset code review) + lane status snapshot.
 
-Usage: python -m fnirs_bids.packet <R6> [--loop SECONDS --until EPOCH]
-For every R6<PATH_TO_DATA> whose STATE ends with 'gated_ok' or 'gate_failed' and whose packet is missing or older than the
-gate report, writes R6/reviews/packets/<id>.md. Always rewrites R6/status_snapshot.tsv (id, state, subjects, hours,
+Usage: python -m fnirs_bids.packet <DATA_ROOT> [--loop SECONDS --until EPOCH]
+For every DATA_ROOT<PATH_TO_DATA> whose STATE ends with 'gated_ok' or 'gate_failed' and whose packet is missing or older than the
+gate report, writes DATA_ROOT/reviews/packets/<id>.md. Always rewrites DATA_ROOT/status_snapshot.tsv (id, state, subjects, hours,
 files, bytes, validator errors, privacy findings, roundtrip ok/n, review verdict, nemar id).
 """
 from __future__ import annotations
@@ -34,8 +34,8 @@ def _first(globpat):
     return g[0] if g else None
 
 
-def packet(r6, pid, plan):
-    w = os.path.join(r6, 'work', pid)
+def packet(DATA_ROOT, pid, plan):
+    w = os.path.join(DATA_ROOT, 'work', pid)
     b = os.path.join(w, 'bids')
     g = json.load(open(os.path.join(w, 'conv', 'gate_report.json')))
     rep = json.load(open(os.path.join(w, 'conv', 'conversion_report.json')))
@@ -49,8 +49,8 @@ def packet(r6, pid, plan):
              f"device: {plan.get('device')} | licence: {plan.get('licence')} | census hours {plan.get('hours')} | "
              f"census participants {plan.get('participants')}")
     L.append(f'- BIDS tree: {b}')
-    L.append(f'- converter snapshot: {r6}/code/{snap}/scripts/fnirs_bids (commit {snap})')
-    cfgp = os.path.join(r6, 'code', str(snap), 'scripts', 'fnirs_bids', 'configs', pid + '.json')
+    L.append(f'- converter snapshot: {DATA_ROOT}/code/{snap}/scripts/fnirs_bids (commit {snap})')
+    cfgp = os.path.join(DATA_ROOT, 'code', str(snap), 'scripts', 'fnirs_bids', 'configs', pid + '.json')
     L.append(f"- dataset config: {cfgp if os.path.exists(cfgp) else 'none (template defaults)'}")
     L.append('')
     L.append('## Gate report')
@@ -106,15 +106,15 @@ def packet(r6, pid, plan):
             L.append('```')
             L.append(_read(p, 1500))
             L.append('```')
-    out = os.path.join(r6, 'reviews', 'packets', pid + '.md')
+    out = os.path.join(DATA_ROOT, 'reviews', 'packets', pid + '.md')
     os.makedirs(os.path.dirname(out), exist_ok=True)
     with open(out + '.tmp', 'w', encoding='utf-8') as f:
         f.write('\n'.join(L) + '\n')
     os.replace(out + '.tmp', out)
 
 
-def verdict(r6, pid):
-    t = _read(os.path.join(r6, 'reviews', pid + '.md'), 400000)
+def verdict(DATA_ROOT, pid):
+    t = _read(os.path.join(DATA_ROOT, 'reviews', pid + '.md'), 400000)
     for line in t.splitlines():
         s = line.strip().strip('*').strip()
         if s.upper().startswith('VERDICT'):
@@ -124,10 +124,10 @@ def verdict(r6, pid):
     return 'pending' if not t else 'unparsed'
 
 
-def once(r6):
-    plan = {r['id']: r for r in csv.DictReader(open(os.path.join(r6, 'plan', 'plan.tsv')), delimiter='\t')}
+def once(DATA_ROOT):
+    plan = {r['id']: r for r in csv.DictReader(open(os.path.join(DATA_ROOT, 'plan', 'plan.tsv')), delimiter='\t')}
     rows = []
-    for w in sorted(glob.glob(os.path.join(r6, 'work', '*'))):
+    for w in sorted(glob.glob(os.path.join(DATA_ROOT, 'work', '*'))):
         pid = os.path.basename(w)
         if pid not in plan:
             continue
@@ -139,15 +139,15 @@ def once(r6):
                 g = json.load(open(gp))
             except Exception:  # noqa: BLE001
                 g = {}
-        pk = os.path.join(r6, 'reviews', 'packets', pid + '.md')
-        allowed = set(_read(os.path.join(r6, 'ALLOWED_SNAPS'), 10000).split())
+        pk = os.path.join(DATA_ROOT, 'reviews', 'packets', pid + '.md')
+        allowed = set(_read(os.path.join(DATA_ROOT, 'ALLOWED_SNAPS'), 10000).split())
         try:
             cur = json.load(open(os.path.join(w, 'bids', 'code', 'summary.json'))).get('converter_commit', '')
         except Exception:  # noqa: BLE001
             cur = ''
         if g and st == 'gated_ok' and cur in allowed and (not os.path.exists(pk) or os.path.getmtime(pk) < os.path.getmtime(gp)):
             try:
-                packet(r6, pid, plan[pid])
+                packet(DATA_ROOT, pid, plan[pid])
             except Exception as ex:  # noqa: BLE001
                 print('PACKET_FAIL', pid, type(ex).__name__, str(ex)[:200], flush=True)
         dep = _read(os.path.join(w, 'deposit', 'fnirs_deposit.status'), 2_000_000).strip().splitlines()
@@ -167,10 +167,10 @@ def once(r6):
         rows.append([pid, st, g.get('subjects', ''), g.get('hours', ''), g.get('files', ''), g.get('bytes', ''),
                      (g.get('validator') or {}).get('errors', ''), (g.get('privacy') or {}).get('findings', ''),
                      f"{(g.get('roundtrip') or {}).get('ok', '')}/{(g.get('roundtrip') or {}).get('n', '')}",
-                     verdict(r6, pid), _read(os.path.join(w, 'NEMAR_ID'), 50).strip(),
+                     verdict(DATA_ROOT, pid), _read(os.path.join(w, 'NEMAR_ID'), 50).strip(),
                      (dep[-1][:160] if dep else ''), snapc, rules, scen,
                      ';'.join(k for k in ((g.get('validator') or {}).get('codes') or {}) if k.startswith('error'))])
-    out = os.path.join(r6, 'status_snapshot.tsv')
+    out = os.path.join(DATA_ROOT, 'status_snapshot.tsv')
     with open(out + '.tmp', 'w') as f:
         f.write('\t'.join(['id', 'state', 'subjects', 'hours', 'files', 'bytes', 'val_err', 'privacy', 'rt',
                            'review', 'nemar_id', 'deposit_last', 'snap', 'subject_rules', 'subjects_census',
@@ -183,16 +183,16 @@ def once(r6):
 
 def main(argv=None):
     a = argv or sys.argv[1:]
-    r6 = a[0]
+    DATA_ROOT = a[0]
     if '--loop' in a:
         step = int(a[a.index('--loop') + 1])
         until = float(a[a.index('--until') + 1]) if '--until' in a else time.time() + 12 * 3600
         stop = a[a.index('--stop') + 1] if '--stop' in a else 'STOP_PACKETS'
-        while time.time() < until and not os.path.exists(os.path.join(r6, stop)):
-            once(r6)
+        while time.time() < until and not os.path.exists(os.path.join(DATA_ROOT, stop)):
+            once(DATA_ROOT)
             time.sleep(step)
     else:
-        once(r6)
+        once(DATA_ROOT)
     return 0
 
 

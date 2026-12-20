@@ -24,7 +24,7 @@ import urllib.error
 import urllib.request
 
 sys.path.insert(0, os.path.dirname(__file__))
-from common import UA, log, R5, claim_key, dataset_identity, _ident_from_key  # noqa: E402,F401
+from common import UA, log, DATA_ROOT, claim_key, dataset_identity, _ident_from_key  # noqa: E402,F401
 
 MAN, LANE = (sys.argv[1], sys.argv[2]) if len(sys.argv) > 2 and not sys.argv[1].startswith('-') else (None, None)
 args = sys.argv[3:] if MAN else []
@@ -33,8 +33,8 @@ FLOOR = float(args[args.index('--floor-tb') + 1]) * 1e12 if '--floor-tb' in args
 THREADS = int(args[args.index('--threads') + 1]) if '--threads' in args else 4
 MAXDS = float(args[args.index('--max-dataset-gb') + 1]) * 1e9 if '--max-dataset-gb' in args else float('inf')
 MINDS = float(args[args.index('--min-dataset-gb') + 1]) * 1e9 if '--min-dataset-gb' in args else 0
-DATA = os.path.join(R5, 'data')
-LEDGER = os.path.join(R5, 'download', 'ledger')
+DATA = os.path.join(DATA_ROOT, 'data')
+LEDGER = os.path.join(DATA_ROOT, 'download', 'ledger')
 if MAN:
     os.makedirs(DATA, exist_ok=True)
     os.makedirs(LEDGER, exist_ok=True)
@@ -315,12 +315,12 @@ def main():
                 log('claimed under another cid spelling, skip', r['cid'])
                 continue
             if CAP != float('inf') and committed_bytes() + r['total_bytes'] > CAP:
-                open(os.path.join(R5, 'download', f'PAUSED_CAP_{LANE}'), 'w').write(
+                open(os.path.join(DATA_ROOT, 'download', f'PAUSED_CAP_{LANE}'), 'w').write(
                     f"{time.strftime('%FT%TZ', time.gmtime())} cap {CAP} reached; next {r['cid']} {r['total_bytes']} bytes not started\n")
                 log('CAP reached; stop before', r['cid'])
                 break
             if free_bytes() - r['total_bytes'] < FLOOR:
-                open(os.path.join(R5, 'download', f'PAUSED_FLOOR_{LANE}'), 'w').write(
+                open(os.path.join(DATA_ROOT, 'download', f'PAUSED_FLOOR_{LANE}'), 'w').write(
                     f"{time.strftime('%FT%TZ', time.gmtime())} free {free_bytes()} - {r['total_bytes']} < floor {FLOOR}\n")
                 log('FLOOR reached; stop before', r['cid'])
                 break

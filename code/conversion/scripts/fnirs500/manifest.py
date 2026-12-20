@@ -13,7 +13,7 @@ import re
 import sys
 
 sys.path.insert(0, os.path.dirname(__file__))
-from common import read_jsonl, R5  # noqa: E402
+from common import read_jsonl, DATA_ROOT  # noqa: E402
 
 V, OUT = sys.argv[1], sys.argv[2]
 _a = sys.argv[3:]
@@ -56,7 +56,7 @@ for r in rows:
                    'checksum': f.get('checksum')})
     total = sum(f['size'] or 0 for f in fl)
     lane = LANE_PREFIX + (src if BY_SOURCE else LANE.get(src, 'other'))
-    row = {'cid': cid, 'source': src, 'lane': lane, 'target_dir': os.path.join(R5, 'data', src, safe), 'total_bytes': total,
+    row = {'cid': cid, 'source': src, 'lane': lane, 'target_dir': os.path.join(DATA_ROOT, 'data', src, safe), 'total_bytes': total,
            'n_files': len(fl), 'missing_url': missing[:50], 'n_missing_url': len(missing), 'title': r['title'],
            'license': r['license'], 'participants': r['participants'], 'gold': r['gold'], 'files': fl}
     out.append(row)

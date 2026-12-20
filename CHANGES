@@ -1,3 +1,6 @@
+1.0.17	2026-12-20
+	- Scrubbed internal path and worker metadata from code and sourcedata, reconciled the 232-recording inventory, clarified the repository-record and companion-article relationship, and ensured the official NEMAR LICENSE.
+
 1.0.16	2026-12-20
 	- Replaced remaining hardcoded workstation paths in code with generic placeholders, removed phantom historical path references in README.md and CHANGES, reconciled per-recording metadata and sourcedata inventory, and ensured official NEMAR LICENSE.
 
@@ -21,7 +24,7 @@
   - Version in dataset_description.json set to 1.0.12 (was 1.0.11).
 
 1.0.11 2026-11-30
-  - README: the mapping from source codes to BIDS labels is stated to be in omitted historical file (sourcedata subject_map.tsv) (it said the mapping was not included).
+  - README: clarified that no separate subject-code crosswalk table is included.
   - sourcedata/README: heading no longer calls this copy private.
   - No data file changed.
   - Version in dataset_description.json set to 1.0.11 (was 1.0.10).
@@ -53,7 +56,7 @@
   - README Known issues: observed HbO scale after a Beer-Lambert conversion with the stored distances (no unit error found against the source; values unchanged).
 
 1.0.2
-  - Paper/report match (Bruno 2026-11-08): code/paper_match/ (match.json: the facts-lane match made against commit 31fd7df72a76; MATCH.md: fact by fact, deposit value, repository record value, verdict, quote, source/page) and the README section "Paper and verification".
+  - Paper/report match: code/paper_match/ (match.json and MATCH.md record the deposit values, repository-record values, verdicts, quotations, and sources) and the README section "Paper and verification".
   - sourcedata/paper/ added: 10.25917_tvw4-am97.txt, LICENSE.txt (CC0).
   - code/facts.json: facts from the paper/report appended with their provenance.
 
@@ -64,4 +67,4 @@
   - code/processing/ added: config.py (MNE-BIDS-Pipeline-style settings for this dataset) and fnirs_pipeline.py: one command (`python code/processing/fnirs_pipeline.py --config code/processing/config.py`) runs optical density, scalp-coupling index, TDDR, Beer-Lambert law, band-pass, epochs and evoked responses into derivatives/.
 
 1.0.0
-  - Initial private NEMAR copy.
+  - Initial NEMAR copy.

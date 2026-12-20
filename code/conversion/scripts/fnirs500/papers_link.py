@@ -1,12 +1,12 @@
-"""fNIRS dataset -> paper linking: resolve, score, pick, fill from OA full text (Voyager Job; stdlib + common.http).
+"""fNIRS dataset -> paper linking: resolve, score, pick, fill from OA full text (batch job; stdlib + common.http).
 
-    python3 papers_link.py link     -> R5/papers/{papers.resolved.jsonl, links.scored.jsonl}
-    python3 papers_link.py fill     -> R5/papers/{fulltext/<pmcid|key>.json, fill.jsonl}
-    python3 papers_link.py write    -> R5/census/{paper_links.csv, fnirs_datasets_papers.csv, PAPERS.md} + gap counts
+    python3 papers_link.py link     -> DATA_ROOT/papers/{papers.resolved.jsonl, links.scored.jsonl}
+    python3 papers_link.py fill     -> DATA_ROOT/papers/{fulltext/<pmcid|key>.json, fill.jsonl}
+    python3 papers_link.py write    -> DATA_ROOT/census/{paper_links.csv, fnirs_datasets_papers.csv, PAPERS.md} + gap counts
 
-Inputs: R5/papers/r1_repo.jsonl, r2_reverse.jsonl, r3_title.jsonl, r4_exa.jsonl (optional), R5/literature/leads.tsv,
-R5/extra/literature/leads.*.tsv (+papers.extra.jsonl), census paper_doi (gold / DataCite / text / title match),
-R5/verify/candidates.jsonl 'papers' (PMC ids from the literature harvest).
+Inputs: DATA_ROOT/papers/r1_repo.jsonl, r2_reverse.jsonl, r3_title.jsonl, r4_exa.jsonl (optional), DATA_ROOT/literature/leads.tsv,
+DATA_ROOT/extra/literature/leads.*.tsv (+papers.extra.jsonl), census paper_doi (gold / DataCite / text / title match),
+DATA_ROOT/verify/candidates.jsonl 'papers' (PMC ids from the literature harvest).
 Paper metadata: OpenAlex singleton GET /works/doi:<doi> (free; no search calls), fallback Crossref /works/<doi>,
 Europe PMC for PMID/PMCID. Full text: Europe PMC fullTextXML (PMC OA subset), else the OpenAlex best OA location
 (landing HTML or PDF through pypdf when available).
@@ -25,16 +25,16 @@ from collections import Counter, defaultdict
 HERE = os.path.dirname(os.path.abspath(__file__))
 sys.path.insert(0, HERE)
 sys.path.insert(0, '<PATH_TO_DATA>')
-sys.path.insert(0, os.path.join(os.environ.get('R5', '<WORK_DIR>'), 'papers', 'pylib'))  # vendored pypdf (pure python)
+sys.path.insert(0, os.path.join(os.environ.get('DATA_ROOT', '<WORK_DIR>'), 'papers', 'pylib'))  # vendored pypdf (pure python)
 from common import CACHE, STATS, WORK, http, jget, log  # noqa: E402
-from papers_lib import (CENSUS, P, R5, author_overlap, clean_doi, is_data_doi, is_preprint_doi, jl, read_rows,  # noqa: E402
+from papers_lib import (CENSUS, P, DATA_ROOT, author_overlap, clean_doi, is_data_doi, is_preprint_doi, jl, read_rows,  # noqa: E402
                         reconstruct_abstract, split_creators, title_sim, write_csv, DATA_JOURNALS)
 import papers_extract as PX  # noqa: E402
 
 JOB = os.environ.get('JOB_NAME', 'local')
 OUTC = os.environ.get('CENSUS_OUT', CENSUS)
 os.makedirs(OUTC, exist_ok=True)
-MAILTO = 'b.aristimunha@gmail.com'
+MAILTO = '<CONTACT_EMAIL>'
 FNIRS_RE = re.compile(r'fnirs|f-nirs|near[- ]infrared|\bnirs\b|optical topograph|diffuse optical|hemodynamic|haemodynamic|hyperscanning', re.I)
 
 STRONG_REL = re.compile(r'issupplementto|isdescribedby|isreferencedby|iscitedby|is-supplement|issupplementedby|article_doi|osf preprint|'
@@ -94,7 +94,7 @@ def gather(rows):
             ev[x['cid']].append({'key': key, 'route': x['route'], 'relation': x.get('relation'), 'source': x.get('source'),
                                  'evidence': x.get('evidence'), 'paper': p, 'query': x.get('query')})
     # literature lane: dataset id in paper full text (data-availability section or body)
-    for fn in [os.path.join(R5, 'literature', 'leads.tsv')] + [os.path.join(R5, 'extra', 'literature', f'leads.{i}.tsv') for i in range(4)]:
+    for fn in [os.path.join(DATA_ROOT, 'literature', 'leads.tsv')] + [os.path.join(DATA_ROOT, 'extra', 'literature', f'leads.{i}.tsv') for i in range(4)]:
         if not os.path.exists(fn):
             continue
         for l in csv.DictReader(open(fn), delimiter='\t'):
@@ -109,7 +109,7 @@ def gather(rows):
                                       'source': 'literature-lane:' + os.path.basename(fn), 'section': l.get('section'),
                                       'evidence': f"paper {pm or d} links {l.get('url')} in section '{l.get('section')}'",
                                       'paper': {'pmcid': pm if pm.startswith('PMC') else None, 'doi': d, 'title': l.get('title'), 'year': l.get('year')}})
-    cand = {x.get('cid'): x for x in jl(os.path.join(R5, 'verify', 'candidates.jsonl'))}
+    cand = {x.get('cid'): x for x in jl(os.path.join(DATA_ROOT, 'verify', 'candidates.jsonl'))}
     for r in rows:
         cid = r['cid']
         pd = clean_doi(r.get('paper_doi')) if r.get('paper_doi') not in ('', 'unknown', None) else ''

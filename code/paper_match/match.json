@@ -22,7 +22,7 @@
   "year": 2026,
   "licence_of_this_copy": "DataCite metadata (CC0)",
   "plain_text": "text/nm000926.txt",
-  "meta": "text/nm000926.meta.json"
+  "meta": "text/metadata record"
  },
  "association": {
   "verdict": "no-paper",
@@ -87,7 +87,7 @@
   "consent": null
  },
  "name_check": {
-  "name": "Frontal fNIRS during ASSR-like tones, frequent-rare tones and rest (Castañeda Gonzalez et al. 2026)",
+  "name": "Bimodal EEG–fNIRS Dataset for Objective Auditory Assessment Using ASSR-like and Frequent–Rare Cortical Auditory Paradigms",
   "mismatches": [],
   "note": "no paper matched; name not checked automatically"
  },
