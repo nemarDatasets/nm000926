@@ -24,7 +24,7 @@ from collections import Counter, defaultdict
 
 HERE = os.path.dirname(os.path.abspath(__file__))
 sys.path.insert(0, HERE)
-sys.path.insert(0, '/work/py')
+sys.path.insert(0, '<PATH_TO_DATA>')
 sys.path.insert(0, os.path.join(os.environ.get('R5', '<WORK_DIR>'), 'papers', 'pylib'))  # vendored pypdf (pure python)
 from common import CACHE, STATS, WORK, http, jget, log  # noqa: E402
 from papers_lib import (CENSUS, P, R5, author_overlap, clean_doi, is_data_doi, is_preprint_doi, jl, read_rows,  # noqa: E402

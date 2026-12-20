@@ -44,7 +44,7 @@ Castañeda Gonzalez, Jhon Jairo, De Silva, Anjula, Bakhshayesh, Hanieh, Tan, Tel
 ## Conversion
 
 - SNIRF files were copied object by object (signals, time, probe, stimuli and auxiliary groups unchanged). Only /nirs/metaDataTags was rewritten: SubjectID set to the BIDS label, MeasurementDate reduced to year-month-01 (or set to unknown when the tag held no date), and tags outside a technical allow-list (units, manufacturer, model, software version, measurement time of day) dropped.
-- Subject labels: plain source codes are kept; other source codes (names, initials, dates in folder names) are replaced by p###. Plain numeric source subject codes (`01`..`39`) are preserved directly as BIDS subject labels (`sub-01`..`sub-39`); `sourcedata/subject_map.tsv` is omitted.
+- Subject labels: plain source codes are kept; other source codes (names, initials, dates in folder names) are replaced by p###. Plain numeric source subject codes (`01`..`39`) are preserved directly as BIDS subject labels (`sub-01`..`sub-39`); `omitted historical file (sourcedata subject_map.tsv)` is omitted.
 - No signal was filtered, resampled, cropped or rescaled. The conversion was checked by re-reading every output SNIRF and comparing samples, time vector and channel list with the source file (all equal), and by counting events independently in the source.
 - 232 of 232 converted files open with mne.io.read_raw_snirf (MNE-Python).
 
@@ -117,3 +117,8 @@ Institutional ethics compliance is stated verbatim in the primary open-access pu
 - `participants.tsv`, `participants.json`: Participant metadata for all `39` subjects.
 - `derivatives/neuralreport/`: 4-file NeuralReport QC summary.
 - `dataset_description.json`, `CHANGES`, `README.md`: Root BIDS metadata.
+
+
+## Sourcedata contents
+
+- `sourcedata/` contains 2462 files (upstream Research Data Australia `doi:10.25917/tvw4-am97` source files, manifests, and licence notes) preserved alongside the BIDS recordings.
