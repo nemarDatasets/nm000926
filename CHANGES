@@ -1,3 +1,6 @@
+1.0.18	2026-12-20
+	- Cleaned the GeneratedBy converter name and aligned the README with the 20-channel per-recording Gate v3.0 count (16 optical plus 4 auxiliary/MISC channels).
+
 1.0.17	2026-12-20
 	- Scrubbed internal path and worker metadata from code and sourcedata, reconciled the 232-recording inventory, clarified the repository-record and companion-article relationship, and ensured the official NEMAR LICENSE.
 
