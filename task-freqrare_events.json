@@ -1,0 +1,43 @@
+{
+  "onset": {
+    "Description": "Onset of the event relative to the first sample of the SNIRF time vector (SNIRF stim onsets minus time[0])",
+    "Units": "s"
+  },
+  "duration": {
+    "Description": "Duration of the event; n/a when the source marks onsets only",
+    "Units": "s"
+  },
+  "trial_type": {
+    "Description": "Semantic event category from source NIRS event table: ASSR block onset, frequent/rare stimulus, block A/B onset, or resting technical marker."
+  },
+  "value": {
+    "Description": "Stimulus amplitude / marker value as stored in the source file"
+  },
+  "event_type": {
+    "Description": "Whether marker denotes a block, stimulus, or technical timing event."
+  },
+  "source_marker": {
+    "Description": "Original short marker code from the synchronized LSL stream."
+  },
+  "condition": {
+    "Description": "Recording-level low, medium, high intensity condition or rest."
+  },
+  "relative_level_db": {
+    "Description": "Stimulus level in dB relative to participant-specific pure-tone hearing threshold; n/a for rest."
+  },
+  "block_index": {
+    "Description": "Sequential stimulation block index."
+  },
+  "block_type": {
+    "Description": "Frequent-rare block A or B; tone identities reverse between blocks."
+  },
+  "stimulus": {
+    "Description": "Source tone identity s1 or s2; n/a for block onset."
+  },
+  "stimulus_index": {
+    "Description": "Sequential tone index within block."
+  },
+  "marker_index": {
+    "Description": "Sequential technical marker within resting-state recording."
+  }
+}

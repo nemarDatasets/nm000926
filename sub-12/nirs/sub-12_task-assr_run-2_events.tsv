@@ -1,0 +1,16 @@
+onset	duration	trial_type	event_type	block_index	source_marker	condition	relative_level_db
+93.280000000	15.000000000	assr_block_onset	block	1	s1	medium	50.000000000
+121.700000000	15.000000000	assr_block_onset	block	2	s1	medium	50.000000000
+151.300000000	15.000000000	assr_block_onset	block	3	s1	medium	50.000000000
+177.800000000	15.000000000	assr_block_onset	block	4	s1	medium	50.000000000
+206.600000000	15.000000000	assr_block_onset	block	5	s1	medium	50.000000000
+234.120000000	15.000000000	assr_block_onset	block	6	s1	medium	50.000000000
+262.080000000	15.000000000	assr_block_onset	block	7	s1	medium	50.000000000
+288.160000000	15.000000000	assr_block_onset	block	8	s1	medium	50.000000000
+313.700000000	15.000000000	assr_block_onset	block	9	s1	medium	50.000000000
+342.660000000	15.000000000	assr_block_onset	block	10	s1	medium	50.000000000
+367.740000000	15.000000000	assr_block_onset	block	11	s1	medium	50.000000000
+397.000000000	15.000000000	assr_block_onset	block	12	s1	medium	50.000000000
+426.240000000	15.000000000	assr_block_onset	block	13	s1	medium	50.000000000
+452.080000000	15.000000000	assr_block_onset	block	14	s1	medium	50.000000000
+477.580000000	15.000000000	assr_block_onset	block	15	s1	medium	50.000000000

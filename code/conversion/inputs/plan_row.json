@@ -1,0 +1,18 @@
+{
+ "id": "doi_10_25917_tvw4_am97",
+ "cid": "doi:10.25917/tvw4-am97",
+ "decision": "convert",
+ "reason": "goal300 new",
+ "family": "snirf",
+ "fam_order": "1",
+ "hours": "",
+ "participants": "39",
+ "format": "snirf",
+ "device": "Artinis OctaMon",
+ "licence": "CC-BY-4.0",
+ "size_gb": "",
+ "n_files": "",
+ "bids_compliant": "no",
+ "local_path": "<WORK_DIR>",
+ "title": "Bimodal EEG\u2013fNIRS Dataset for Objective Auditory Assessment Using ASSR-like and Frequent\u2013Rare Cortical Auditory Paradigms"
+}

@@ -1,0 +1,1144 @@
+{
+ "id": "doi_10_25917_tvw4_am97",
+ "qc_version": "qc-1",
+ "n_recordings": 232,
+ "n_read": 232,
+ "channels_per_recording": {
+  "16": 232
+ },
+ "n_subjects": 39,
+ "recordings_per_subject": {
+  "5": 2,
+  "6": 37
+ },
+ "channels_per_subject_max": {
+  "16": 39
+ },
+ "sources_used": {
+  "8": 232
+ },
+ "detectors_used": {
+  "2": 232
+ },
+ "sd_pairs": {
+  "8": 232
+ },
+ "wavelengths": {
+  "760,850": 232
+ },
+ "channel_types_total": {
+  "raw": 3712
+ },
+ "channel_type_sets": {
+  "raw:16": 232
+ },
+ "short_pairs": {
+  "4": 232
+ },
+ "short_how": {
+  "channels.tsv short_channel": 232
+ },
+ "layout_signatures": 1,
+ "layout_main_share": 1.0,
+ "outlier_recordings": [
+  {
+   "file": "sub-03/nirs/sub-03_task-assr_run-1_nirs.snirf",
+   "subject": "03",
+   "why": [
+    "pct_channels_flat_gt50=25.0%"
+   ]
+  },
+  {
+   "file": "sub-03/nirs/sub-03_task-assr_run-2_nirs.snirf",
+   "subject": "03",
+   "why": [
+    "pct_channels_flat_gt50=31.25%"
+   ]
+  },
+  {
+   "file": "sub-03/nirs/sub-03_task-assr_run-3_nirs.snirf",
+   "subject": "03",
+   "why": [
+    "pct_channels_flat_gt50=31.25%"
+   ]
+  },
+  {
+   "file": "sub-03/nirs/sub-03_task-freqrare_run-1_nirs.snirf",
+   "subject": "03",
+   "why": [
+    "pct_channels_flat_gt50=31.25%"
+   ]
+  },
+  {
+   "file": "sub-03/nirs/sub-03_task-freqrare_run-2_nirs.snirf",
+   "subject": "03",
+   "why": [
+    "pct_channels_flat_gt50=31.25%"
+   ]
+  },
+  {
+   "file": "sub-03/nirs/sub-03_task-rest_nirs.snirf",
+   "subject": "03",
+   "why": [
+    "pct_channels_flat_gt50=31.25%"
+   ]
+  },
+  {
+   "file": "sub-04/nirs/sub-04_task-assr_run-1_nirs.snirf",
+   "subject": "04",
+   "why": [
+    "pct_channels_flat_gt50=31.25%"
+   ]
+  },
+  {
+   "file": "sub-04/nirs/sub-04_task-assr_run-2_nirs.snirf",
+   "subject": "04",
+   "why": [
+    "pct_channels_flat_gt50=31.25%"
+   ]
+  },
+  {
+   "file": "sub-04/nirs/sub-04_task-assr_run-3_nirs.snirf",
+   "subject": "04",
+   "why": [
+    "pct_channels_flat_gt50=31.25%"
+   ]
+  },
+  {
+   "file": "sub-04/nirs/sub-04_task-freqrare_run-1_nirs.snirf",
+   "subject": "04",
+   "why": [
+    "pct_channels_flat_gt50=37.5%"
+   ]
+  },
+  {
+   "file": "sub-04/nirs/sub-04_task-freqrare_run-2_nirs.snirf",
+   "subject": "04",
+   "why": [
+    "pct_channels_flat_gt50=37.5%"
+   ]
+  },
+  {
+   "file": "sub-04/nirs/sub-04_task-rest_nirs.snirf",
+   "subject": "04",
+   "why": [
+    "pct_channels_flat_gt50=31.25%"
+   ]
+  },
+  {
+   "file": "sub-05/nirs/sub-05_task-assr_run-1_nirs.snirf",
+   "subject": "05",
+   "why": [
+    "pct_channels_flat_gt50=31.25%"
+   ]
+  },
+  {
+   "file": "sub-05/nirs/sub-05_task-assr_run-2_nirs.snirf",
+   "subject": "05",
+   "why": [
+    "pct_channels_flat_gt50=25.0%"
+   ]
+  },
+  {
+   "file": "sub-05/nirs/sub-05_task-freqrare_run-1_nirs.snirf",
+   "subject": "05",
+   "why": [
+    "pct_channels_flat_gt50=50.0%"
+   ]
+  },
+  {
+   "file": "sub-05/nirs/sub-05_task-freqrare_run-2_nirs.snirf",
+   "subject": "05",
+   "why": [
+    "pct_channels_flat_gt50=31.25%"
+   ]
+  },
+  {
+   "file": "sub-05/nirs/sub-05_task-rest_nirs.snirf",
+   "subject": "05",
+   "why": [
+    "pct_channels_flat_gt50=31.25%"
+   ]
+  },
+  {
+   "file": "sub-07/nirs/sub-07_task-assr_run-3_nirs.snirf",
+   "subject": "07",
+   "why": [
+    "pct_channels_saturated_gt5=100.0%"
+   ]
+  },
+  {
+   "file": "sub-08/nirs/sub-08_task-assr_run-1_nirs.snirf",
+   "subject": "08",
+   "why": [
+    "pct_channels_flat_gt50=31.25%"
+   ]
+  },
+  {
+   "file": "sub-08/nirs/sub-08_task-assr_run-2_nirs.snirf",
+   "subject": "08",
+   "why": [
+    "pct_channels_flat_gt50=25.0%"
+   ]
+  },
+  {
+   "file": "sub-08/nirs/sub-08_task-assr_run-3_nirs.snirf",
+   "subject": "08",
+   "why": [
+    "pct_channels_flat_gt50=25.0%"
+   ]
+  },
+  {
+   "file": "sub-08/nirs/sub-08_task-freqrare_run-1_nirs.snirf",
+   "subject": "08",
+   "why": [
+    "pct_channels_flat_gt50=31.25%"
+   ]
+  },
+  {
+   "file": "sub-08/nirs/sub-08_task-freqrare_run-2_nirs.snirf",
+   "subject": "08",
+   "why": [
+    "pct_channels_flat_gt50=31.25%"
+   ]
+  },
+  {
+   "file": "sub-08/nirs/sub-08_task-rest_nirs.snirf",
+   "subject": "08",
+   "why": [
+    "pct_channels_flat_gt50=25.0%"
+   ]
+  },
+  {
+   "file": "sub-09/nirs/sub-09_task-assr_run-1_nirs.snirf",
+   "subject": "09",
+   "why": [
+    "pct_channels_flat_gt50=25.0%"
+   ]
+  },
+  {
+   "file": "sub-09/nirs/sub-09_task-assr_run-2_nirs.snirf",
+   "subject": "09",
+   "why": [
+    "pct_channels_flat_gt50=25.0%"
+   ]
+  },
+  {
+   "file": "sub-09/nirs/sub-09_task-assr_run-3_nirs.snirf",
+   "subject": "09",
+   "why": [
+    "pct_channels_flat_gt50=31.25%"
+   ]
+  },
+  {
+   "file": "sub-09/nirs/sub-09_task-freqrare_run-1_nirs.snirf",
+   "subject": "09",
+   "why": [
+    "pct_channels_flat_gt50=25.0%"
+   ]
+  },
+  {
+   "file": "sub-09/nirs/sub-09_task-freqrare_run-2_nirs.snirf",
+   "subject": "09",
+   "why": [
+    "pct_channels_flat_gt50=25.0%"
+   ]
+  },
+  {
+   "file": "sub-09/nirs/sub-09_task-rest_nirs.snirf",
+   "subject": "09",
+   "why": [
+    "pct_channels_flat_gt50=25.0%"
+   ]
+  },
+  {
+   "file": "sub-10/nirs/sub-10_task-assr_run-1_nirs.snirf",
+   "subject": "10",
+   "why": [
+    "pct_channels_flat_gt50=25.0%"
+   ]
+  },
+  {
+   "file": "sub-10/nirs/sub-10_task-assr_run-2_nirs.snirf",
+   "subject": "10",
+   "why": [
+    "signal SD outlier (z=5.31)",
+    "pct_channels_flat_gt50=25.0%"
+   ]
+  },
+  {
+   "file": "sub-10/nirs/sub-10_task-assr_run-3_nirs.snirf",
+   "subject": "10",
+   "why": [
+    "pct_channels_flat_gt50=31.25%"
+   ]
+  },
+  {
+   "file": "sub-10/nirs/sub-10_task-freqrare_run-1_nirs.snirf",
+   "subject": "10",
+   "why": [
+    "pct_channels_flat_gt50=25.0%"
+   ]
+  },
+  {
+   "file": "sub-10/nirs/sub-10_task-freqrare_run-2_nirs.snirf",
+   "subject": "10",
+   "why": [
+    "pct_channels_flat_gt50=25.0%"
+   ]
+  },
+  {
+   "file": "sub-10/nirs/sub-10_task-rest_nirs.snirf",
+   "subject": "10",
+   "why": [
+    "pct_channels_flat_gt50=25.0%"
+   ]
+  },
+  {
+   "file": "sub-11/nirs/sub-11_task-assr_run-1_nirs.snirf",
+   "subject": "11",
+   "why": [
+    "signal SD outlier (z=4.72)",
+    "pct_channels_flat_gt50=25.0%"
+   ]
+  },
+  {
+   "file": "sub-11/nirs/sub-11_task-freqrare_run-2_nirs.snirf",
+   "subject": "11",
+   "why": [
+    "pct_channels_flat_gt50=25.0%"
+   ]
+  },
+  {
+   "file": "sub-11/nirs/sub-11_task-rest_nirs.snirf",
+   "subject": "11",
+   "why": [
+    "pct_channels_flat_gt50=25.0%"
+   ]
+  },
+  {
+   "file": "sub-12/nirs/sub-12_task-assr_run-1_nirs.snirf",
+   "subject": "12",
+   "why": [
+    "pct_channels_flat_gt50=68.75%"
+   ]
+  },
+  {
+   "file": "sub-12/nirs/sub-12_task-assr_run-2_nirs.snirf",
+   "subject": "12",
+   "why": [
+    "pct_channels_flat_gt50=68.75%"
+   ]
+  },
+  {
+   "file": "sub-12/nirs/sub-12_task-assr_run-3_nirs.snirf",
+   "subject": "12",
+   "why": [
+    "pct_channels_flat_gt50=68.75%"
+   ]
+  },
+  {
+   "file": "sub-12/nirs/sub-12_task-freqrare_run-1_nirs.snirf",
+   "subject": "12",
+   "why": [
+    "pct_channels_flat_gt50=68.75%"
+   ]
+  },
+  {
+   "file": "sub-12/nirs/sub-12_task-freqrare_run-2_nirs.snirf",
+   "subject": "12",
+   "why": [
+    "pct_channels_flat_gt50=62.5%"
+   ]
+  },
+  {
+   "file": "sub-12/nirs/sub-12_task-rest_nirs.snirf",
+   "subject": "12",
+   "why": [
+    "pct_channels_flat_gt50=68.75%"
+   ]
+  },
+  {
+   "file": "sub-13/nirs/sub-13_task-assr_run-1_nirs.snirf",
+   "subject": "13",
+   "why": [
+    "pct_channels_flat_gt50=50.0%"
+   ]
+  },
+  {
+   "file": "sub-13/nirs/sub-13_task-assr_run-2_nirs.snirf",
+   "subject": "13",
+   "why": [
+    "pct_channels_flat_gt50=43.75%"
+   ]
+  },
+  {
+   "file": "sub-13/nirs/sub-13_task-assr_run-3_nirs.snirf",
+   "subject": "13",
+   "why": [
+    "pct_channels_flat_gt50=25.0%"
+   ]
+  },
+  {
+   "file": "sub-13/nirs/sub-13_task-freqrare_run-1_nirs.snirf",
+   "subject": "13",
+   "why": [
+    "pct_channels_flat_gt50=43.75%"
+   ]
+  },
+  {
+   "file": "sub-13/nirs/sub-13_task-freqrare_run-2_nirs.snirf",
+   "subject": "13",
+   "why": [
+    "pct_channels_flat_gt50=43.75%"
+   ]
+  },
+  {
+   "file": "sub-13/nirs/sub-13_task-rest_nirs.snirf",
+   "subject": "13",
+   "why": [
+    "pct_channels_flat_gt50=43.75%"
+   ]
+  },
+  {
+   "file": "sub-16/nirs/sub-16_task-assr_run-1_nirs.snirf",
+   "subject": "16",
+   "why": [
+    "pct_channels_flat_gt50=31.25%"
+   ]
+  },
+  {
+   "file": "sub-16/nirs/sub-16_task-assr_run-2_nirs.snirf",
+   "subject": "16",
+   "why": [
+    "pct_channels_flat_gt50=31.25%"
+   ]
+  },
+  {
+   "file": "sub-16/nirs/sub-16_task-assr_run-3_nirs.snirf",
+   "subject": "16",
+   "why": [
+    "pct_channels_flat_gt50=25.0%"
+   ]
+  },
+  {
+   "file": "sub-16/nirs/sub-16_task-freqrare_run-1_nirs.snirf",
+   "subject": "16",
+   "why": [
+    "pct_channels_flat_gt50=31.25%"
+   ]
+  },
+  {
+   "file": "sub-16/nirs/sub-16_task-freqrare_run-2_nirs.snirf",
+   "subject": "16",
+   "why": [
+    "pct_channels_flat_gt50=31.25%"
+   ]
+  },
+  {
+   "file": "sub-16/nirs/sub-16_task-rest_nirs.snirf",
+   "subject": "16",
+   "why": [
+    "pct_channels_flat_gt50=25.0%"
+   ]
+  },
+  {
+   "file": "sub-17/nirs/sub-17_task-assr_run-1_nirs.snirf",
+   "subject": "17",
+   "why": [
+    "pct_channels_flat_gt50=31.25%"
+   ]
+  },
+  {
+   "file": "sub-17/nirs/sub-17_task-assr_run-2_nirs.snirf",
+   "subject": "17",
+   "why": [
+    "pct_channels_flat_gt50=31.25%"
+   ]
+  },
+  {
+   "file": "sub-17/nirs/sub-17_task-assr_run-3_nirs.snirf",
+   "subject": "17",
+   "why": [
+    "pct_channels_flat_gt50=31.25%"
+   ]
+  },
+  {
+   "file": "sub-17/nirs/sub-17_task-freqrare_run-2_nirs.snirf",
+   "subject": "17",
+   "why": [
+    "pct_channels_flat_gt50=43.75%"
+   ]
+  },
+  {
+   "file": "sub-17/nirs/sub-17_task-rest_nirs.snirf",
+   "subject": "17",
+   "why": [
+    "pct_channels_flat_gt50=37.5%"
+   ]
+  },
+  {
+   "file": "sub-18/nirs/sub-18_task-assr_run-1_nirs.snirf",
+   "subject": "18",
+   "why": [
+    "pct_channels_flat_gt50=31.25%"
+   ]
+  },
+  {
+   "file": "sub-18/nirs/sub-18_task-assr_run-2_nirs.snirf",
+   "subject": "18",
+   "why": [
+    "pct_channels_flat_gt50=31.25%"
+   ]
+  },
+  {
+   "file": "sub-18/nirs/sub-18_task-assr_run-3_nirs.snirf",
+   "subject": "18",
+   "why": [
+    "pct_channels_flat_gt50=25.0%"
+   ]
+  },
+  {
+   "file": "sub-18/nirs/sub-18_task-freqrare_run-1_nirs.snirf",
+   "subject": "18",
+   "why": [
+    "pct_channels_flat_gt50=25.0%"
+   ]
+  },
+  {
+   "file": "sub-18/nirs/sub-18_task-freqrare_run-2_nirs.snirf",
+   "subject": "18",
+   "why": [
+    "pct_channels_flat_gt50=25.0%"
+   ]
+  },
+  {
+   "file": "sub-18/nirs/sub-18_task-rest_nirs.snirf",
+   "subject": "18",
+   "why": [
+    "pct_channels_flat_gt50=25.0%"
+   ]
+  },
+  {
+   "file": "sub-19/nirs/sub-19_task-assr_run-1_nirs.snirf",
+   "subject": "19",
+   "why": [
+    "pct_channels_flat_gt50=25.0%"
+   ]
+  },
+  {
+   "file": "sub-19/nirs/sub-19_task-freqrare_run-2_nirs.snirf",
+   "subject": "19",
+   "why": [
+    "pct_channels_flat_gt50=25.0%"
+   ]
+  },
+  {
+   "file": "sub-20/nirs/sub-20_task-assr_run-1_nirs.snirf",
+   "subject": "20",
+   "why": [
+    "pct_channels_flat_gt50=37.5%"
+   ]
+  },
+  {
+   "file": "sub-20/nirs/sub-20_task-assr_run-2_nirs.snirf",
+   "subject": "20",
+   "why": [
+    "pct_channels_flat_gt50=37.5%"
+   ]
+  },
+  {
+   "file": "sub-20/nirs/sub-20_task-assr_run-3_nirs.snirf",
+   "subject": "20",
+   "why": [
+    "pct_channels_flat_gt50=37.5%"
+   ]
+  },
+  {
+   "file": "sub-20/nirs/sub-20_task-freqrare_run-1_nirs.snirf",
+   "subject": "20",
+   "why": [
+    "pct_channels_flat_gt50=37.5%"
+   ]
+  },
+  {
+   "file": "sub-20/nirs/sub-20_task-freqrare_run-2_nirs.snirf",
+   "subject": "20",
+   "why": [
+    "pct_channels_flat_gt50=37.5%"
+   ]
+  },
+  {
+   "file": "sub-20/nirs/sub-20_task-rest_nirs.snirf",
+   "subject": "20",
+   "why": [
+    "pct_channels_flat_gt50=37.5%"
+   ]
+  },
+  {
+   "file": "sub-23/nirs/sub-23_task-assr_run-1_nirs.snirf",
+   "subject": "23",
+   "why": [
+    "pct_channels_flat_gt50=31.25%"
+   ]
+  },
+  {
+   "file": "sub-23/nirs/sub-23_task-assr_run-3_nirs.snirf",
+   "subject": "23",
+   "why": [
+    "pct_channels_flat_gt50=25.0%"
+   ]
+  },
+  {
+   "file": "sub-23/nirs/sub-23_task-freqrare_run-1_nirs.snirf",
+   "subject": "23",
+   "why": [
+    "pct_channels_flat_gt50=25.0%"
+   ]
+  },
+  {
+   "file": "sub-23/nirs/sub-23_task-rest_nirs.snirf",
+   "subject": "23",
+   "why": [
+    "pct_channels_flat_gt50=25.0%"
+   ]
+  },
+  {
+   "file": "sub-24/nirs/sub-24_task-assr_run-1_nirs.snirf",
+   "subject": "24",
+   "why": [
+    "pct_channels_flat_gt50=25.0%"
+   ]
+  },
+  {
+   "file": "sub-24/nirs/sub-24_task-assr_run-2_nirs.snirf",
+   "subject": "24",
+   "why": [
+    "pct_channels_flat_gt50=25.0%"
+   ]
+  },
+  {
+   "file": "sub-24/nirs/sub-24_task-assr_run-3_nirs.snirf",
+   "subject": "24",
+   "why": [
+    "signal SD outlier (z=5.2)",
+    "pct_channels_flat_gt50=25.0%"
+   ]
+  },
+  {
+   "file": "sub-24/nirs/sub-24_task-freqrare_run-2_nirs.snirf",
+   "subject": "24",
+   "why": [
+    "pct_channels_flat_gt50=25.0%"
+   ]
+  },
+  {
+   "file": "sub-24/nirs/sub-24_task-rest_nirs.snirf",
+   "subject": "24",
+   "why": [
+    "pct_channels_flat_gt50=25.0%"
+   ]
+  },
+  {
+   "file": "sub-25/nirs/sub-25_task-assr_run-1_nirs.snirf",
+   "subject": "25",
+   "why": [
+    "pct_channels_flat_gt50=25.0%"
+   ]
+  },
+  {
+   "file": "sub-25/nirs/sub-25_task-assr_run-3_nirs.snirf",
+   "subject": "25",
+   "why": [
+    "pct_channels_flat_gt50=25.0%"
+   ]
+  },
+  {
+   "file": "sub-25/nirs/sub-25_task-freqrare_run-2_nirs.snirf",
+   "subject": "25",
+   "why": [
+    "pct_channels_flat_gt50=25.0%"
+   ]
+  },
+  {
+   "file": "sub-26/nirs/sub-26_task-assr_run-1_nirs.snirf",
+   "subject": "26",
+   "why": [
+    "pct_channels_flat_gt50=31.25%"
+   ]
+  },
+  {
+   "file": "sub-26/nirs/sub-26_task-assr_run-3_nirs.snirf",
+   "subject": "26",
+   "why": [
+    "pct_channels_flat_gt50=31.25%"
+   ]
+  },
+  {
+   "file": "sub-26/nirs/sub-26_task-freqrare_run-1_nirs.snirf",
+   "subject": "26",
+   "why": [
+    "pct_channels_flat_gt50=37.5%"
+   ]
+  },
+  {
+   "file": "sub-26/nirs/sub-26_task-rest_nirs.snirf",
+   "subject": "26",
+   "why": [
+    "signal SD outlier (z=4.64)"
+   ]
+  },
+  {
+   "file": "sub-27/nirs/sub-27_task-assr_run-1_nirs.snirf",
+   "subject": "27",
+   "why": [
+    "pct_channels_flat_gt50=25.0%"
+   ]
+  },
+  {
+   "file": "sub-27/nirs/sub-27_task-assr_run-2_nirs.snirf",
+   "subject": "27",
+   "why": [
+    "pct_channels_flat_gt50=25.0%"
+   ]
+  },
+  {
+   "file": "sub-27/nirs/sub-27_task-assr_run-3_nirs.snirf",
+   "subject": "27",
+   "why": [
+    "pct_channels_flat_gt50=25.0%"
+   ]
+  },
+  {
+   "file": "sub-27/nirs/sub-27_task-freqrare_run-2_nirs.snirf",
+   "subject": "27",
+   "why": [
+    "pct_channels_flat_gt50=25.0%"
+   ]
+  },
+  {
+   "file": "sub-28/nirs/sub-28_task-assr_run-1_nirs.snirf",
+   "subject": "28",
+   "why": [
+    "pct_channels_flat_gt50=56.25%"
+   ]
+  },
+  {
+   "file": "sub-28/nirs/sub-28_task-assr_run-2_nirs.snirf",
+   "subject": "28",
+   "why": [
+    "pct_channels_flat_gt50=62.5%"
+   ]
+  },
+  {
+   "file": "sub-28/nirs/sub-28_task-assr_run-3_nirs.snirf",
+   "subject": "28",
+   "why": [
+    "pct_channels_flat_gt50=68.75%"
+   ]
+  },
+  {
+   "file": "sub-28/nirs/sub-28_task-freqrare_run-1_nirs.snirf",
+   "subject": "28",
+   "why": [
+    "pct_channels_flat_gt50=81.25%"
+   ]
+  },
+  {
+   "file": "sub-28/nirs/sub-28_task-freqrare_run-2_nirs.snirf",
+   "subject": "28",
+   "why": [
+    "pct_channels_flat_gt50=56.25%"
+   ]
+  },
+  {
+   "file": "sub-28/nirs/sub-28_task-rest_nirs.snirf",
+   "subject": "28",
+   "why": [
+    "pct_channels_flat_gt50=81.25%"
+   ]
+  },
+  {
+   "file": "sub-29/nirs/sub-29_task-assr_run-1_nirs.snirf",
+   "subject": "29",
+   "why": [
+    "pct_channels_flat_gt50=43.75%"
+   ]
+  },
+  {
+   "file": "sub-29/nirs/sub-29_task-assr_run-2_nirs.snirf",
+   "subject": "29",
+   "why": [
+    "pct_channels_flat_gt50=56.25%"
+   ]
+  },
+  {
+   "file": "sub-29/nirs/sub-29_task-assr_run-3_nirs.snirf",
+   "subject": "29",
+   "why": [
+    "pct_channels_flat_gt50=43.75%"
+   ]
+  },
+  {
+   "file": "sub-29/nirs/sub-29_task-freqrare_run-1_nirs.snirf",
+   "subject": "29",
+   "why": [
+    "pct_channels_flat_gt50=43.75%"
+   ]
+  },
+  {
+   "file": "sub-29/nirs/sub-29_task-freqrare_run-2_nirs.snirf",
+   "subject": "29",
+   "why": [
+    "pct_channels_flat_gt50=50.0%"
+   ]
+  },
+  {
+   "file": "sub-29/nirs/sub-29_task-rest_nirs.snirf",
+   "subject": "29",
+   "why": [
+    "pct_channels_flat_gt50=43.75%"
+   ]
+  },
+  {
+   "file": "sub-30/nirs/sub-30_task-assr_run-1_nirs.snirf",
+   "subject": "30",
+   "why": [
+    "pct_channels_flat_gt50=43.75%"
+   ]
+  },
+  {
+   "file": "sub-30/nirs/sub-30_task-assr_run-2_nirs.snirf",
+   "subject": "30",
+   "why": [
+    "pct_channels_flat_gt50=31.25%"
+   ]
+  },
+  {
+   "file": "sub-30/nirs/sub-30_task-assr_run-3_nirs.snirf",
+   "subject": "30",
+   "why": [
+    "pct_channels_flat_gt50=43.75%"
+   ]
+  },
+  {
+   "file": "sub-30/nirs/sub-30_task-freqrare_run-1_nirs.snirf",
+   "subject": "30",
+   "why": [
+    "pct_channels_flat_gt50=43.75%"
+   ]
+  },
+  {
+   "file": "sub-30/nirs/sub-30_task-freqrare_run-2_nirs.snirf",
+   "subject": "30",
+   "why": [
+    "pct_channels_flat_gt50=43.75%"
+   ]
+  },
+  {
+   "file": "sub-30/nirs/sub-30_task-rest_nirs.snirf",
+   "subject": "30",
+   "why": [
+    "pct_channels_flat_gt50=37.5%"
+   ]
+  },
+  {
+   "file": "sub-31/nirs/sub-31_task-freqrare_run-1_nirs.snirf",
+   "subject": "31",
+   "why": [
+    "pct_channels_flat_gt50=25.0%"
+   ]
+  },
+  {
+   "file": "sub-32/nirs/sub-32_task-assr_run-3_nirs.snirf",
+   "subject": "32",
+   "why": [
+    "pct_channels_flat_gt50=25.0%"
+   ]
+  },
+  {
+   "file": "sub-33/nirs/sub-33_task-assr_run-1_nirs.snirf",
+   "subject": "33",
+   "why": [
+    "pct_channels_flat_gt50=31.25%"
+   ]
+  },
+  {
+   "file": "sub-33/nirs/sub-33_task-assr_run-2_nirs.snirf",
+   "subject": "33",
+   "why": [
+    "pct_channels_flat_gt50=31.25%"
+   ]
+  },
+  {
+   "file": "sub-33/nirs/sub-33_task-assr_run-3_nirs.snirf",
+   "subject": "33",
+   "why": [
+    "pct_channels_flat_gt50=25.0%"
+   ]
+  },
+  {
+   "file": "sub-33/nirs/sub-33_task-freqrare_run-1_nirs.snirf",
+   "subject": "33",
+   "why": [
+    "pct_channels_flat_gt50=37.5%"
+   ]
+  },
+  {
+   "file": "sub-33/nirs/sub-33_task-freqrare_run-2_nirs.snirf",
+   "subject": "33",
+   "why": [
+    "pct_channels_flat_gt50=37.5%"
+   ]
+  },
+  {
+   "file": "sub-33/nirs/sub-33_task-rest_nirs.snirf",
+   "subject": "33",
+   "why": [
+    "pct_channels_flat_gt50=43.75%"
+   ]
+  },
+  {
+   "file": "sub-34/nirs/sub-34_task-assr_run-1_nirs.snirf",
+   "subject": "34",
+   "why": [
+    "pct_channels_flat_gt50=37.5%"
+   ]
+  },
+  {
+   "file": "sub-34/nirs/sub-34_task-assr_run-2_nirs.snirf",
+   "subject": "34",
+   "why": [
+    "pct_channels_flat_gt50=37.5%"
+   ]
+  },
+  {
+   "file": "sub-34/nirs/sub-34_task-assr_run-3_nirs.snirf",
+   "subject": "34",
+   "why": [
+    "pct_channels_flat_gt50=43.75%"
+   ]
+  },
+  {
+   "file": "sub-34/nirs/sub-34_task-freqrare_run-1_nirs.snirf",
+   "subject": "34",
+   "why": [
+    "pct_channels_flat_gt50=62.5%"
+   ]
+  },
+  {
+   "file": "sub-34/nirs/sub-34_task-freqrare_run-2_nirs.snirf",
+   "subject": "34",
+   "why": [
+    "pct_channels_flat_gt50=37.5%"
+   ]
+  },
+  {
+   "file": "sub-34/nirs/sub-34_task-rest_nirs.snirf",
+   "subject": "34",
+   "why": [
+    "pct_channels_flat_gt50=56.25%"
+   ]
+  },
+  {
+   "file": "sub-35/nirs/sub-35_task-assr_run-1_nirs.snirf",
+   "subject": "35",
+   "why": [
+    "pct_channels_flat_gt50=25.0%"
+   ]
+  },
+  {
+   "file": "sub-35/nirs/sub-35_task-assr_run-2_nirs.snirf",
+   "subject": "35",
+   "why": [
+    "pct_channels_flat_gt50=25.0%"
+   ]
+  },
+  {
+   "file": "sub-35/nirs/sub-35_task-assr_run-3_nirs.snirf",
+   "subject": "35",
+   "why": [
+    "pct_channels_flat_gt50=25.0%"
+   ]
+  },
+  {
+   "file": "sub-35/nirs/sub-35_task-freqrare_run-1_nirs.snirf",
+   "subject": "35",
+   "why": [
+    "pct_channels_flat_gt50=25.0%"
+   ]
+  },
+  {
+   "file": "sub-35/nirs/sub-35_task-freqrare_run-2_nirs.snirf",
+   "subject": "35",
+   "why": [
+    "pct_channels_flat_gt50=25.0%"
+   ]
+  },
+  {
+   "file": "sub-35/nirs/sub-35_task-rest_nirs.snirf",
+   "subject": "35",
+   "why": [
+    "pct_channels_flat_gt50=25.0%"
+   ]
+  },
+  {
+   "file": "sub-36/nirs/sub-36_task-freqrare_run-1_nirs.snirf",
+   "subject": "36",
+   "why": [
+    "pct_channels_flat_gt50=25.0%"
+   ]
+  },
+  {
+   "file": "sub-36/nirs/sub-36_task-freqrare_run-2_nirs.snirf",
+   "subject": "36",
+   "why": [
+    "pct_channels_flat_gt50=25.0%"
+   ]
+  },
+  {
+   "file": "sub-37/nirs/sub-37_task-assr_run-1_nirs.snirf",
+   "subject": "37",
+   "why": [
+    "pct_channels_flat_gt50=37.5%"
+   ]
+  },
+  {
+   "file": "sub-37/nirs/sub-37_task-assr_run-2_nirs.snirf",
+   "subject": "37",
+   "why": [
+    "pct_channels_flat_gt50=31.25%"
+   ]
+  },
+  {
+   "file": "sub-37/nirs/sub-37_task-assr_run-3_nirs.snirf",
+   "subject": "37",
+   "why": [
+    "pct_channels_flat_gt50=37.5%"
+   ]
+  },
+  {
+   "file": "sub-37/nirs/sub-37_task-freqrare_run-1_nirs.snirf",
+   "subject": "37",
+   "why": [
+    "pct_channels_flat_gt50=37.5%"
+   ]
+  },
+  {
+   "file": "sub-37/nirs/sub-37_task-freqrare_run-2_nirs.snirf",
+   "subject": "37",
+   "why": [
+    "pct_channels_flat_gt50=37.5%"
+   ]
+  },
+  {
+   "file": "sub-37/nirs/sub-37_task-rest_nirs.snirf",
+   "subject": "37",
+   "why": [
+    "pct_channels_flat_gt50=37.5%"
+   ]
+  },
+  {
+   "file": "sub-38/nirs/sub-38_task-assr_run-1_nirs.snirf",
+   "subject": "38",
+   "why": [
+    "pct_channels_flat_gt50=31.25%"
+   ]
+  },
+  {
+   "file": "sub-38/nirs/sub-38_task-assr_run-2_nirs.snirf",
+   "subject": "38",
+   "why": [
+    "pct_channels_flat_gt50=37.5%"
+   ]
+  },
+  {
+   "file": "sub-38/nirs/sub-38_task-assr_run-3_nirs.snirf",
+   "subject": "38",
+   "why": [
+    "pct_channels_flat_gt50=43.75%"
+   ]
+  },
+  {
+   "file": "sub-38/nirs/sub-38_task-freqrare_run-1_nirs.snirf",
+   "subject": "38",
+   "why": [
+    "pct_channels_flat_gt50=31.25%"
+   ]
+  },
+  {
+   "file": "sub-38/nirs/sub-38_task-freqrare_run-2_nirs.snirf",
+   "subject": "38",
+   "why": [
+    "pct_channels_flat_gt50=43.75%"
+   ]
+  },
+  {
+   "file": "sub-38/nirs/sub-38_task-rest_nirs.snirf",
+   "subject": "38",
+   "why": [
+    "pct_channels_flat_gt50=31.25%"
+   ]
+  },
+  {
+   "file": "sub-39/nirs/sub-39_task-assr_run-1_nirs.snirf",
+   "subject": "39",
+   "why": [
+    "pct_channels_flat_gt50=37.5%"
+   ]
+  },
+  {
+   "file": "sub-39/nirs/sub-39_task-assr_run-2_nirs.snirf",
+   "subject": "39",
+   "why": [
+    "pct_channels_flat_gt50=37.5%"
+   ]
+  },
+  {
+   "file": "sub-39/nirs/sub-39_task-assr_run-3_nirs.snirf",
+   "subject": "39",
+   "why": [
+    "pct_channels_flat_gt50=31.25%"
+   ]
+  },
+  {
+   "file": "sub-39/nirs/sub-39_task-freqrare_run-1_nirs.snirf",
+   "subject": "39",
+   "why": [
+    "pct_channels_flat_gt50=31.25%"
+   ]
+  },
+  {
+   "file": "sub-39/nirs/sub-39_task-freqrare_run-2_nirs.snirf",
+   "subject": "39",
+   "why": [
+    "pct_channels_flat_gt50=31.25%"
+   ]
+  },
+  {
+   "file": "sub-39/nirs/sub-39_task-rest_nirs.snirf",
+   "subject": "39",
+   "why": [
+    "pct_channels_flat_gt50=31.25%"
+   ]
+  }
+ ],
+ "n_outlier_recordings": 154,
+ "outlier_subjects": [],
+ "channel_stats_overall": {
+  "n_channels_total": 3712,
+  "pct_channels_flat_gt50": 27.398,
+  "pct_channels_nan_gt50": 0.0,
+  "pct_channels_saturated_gt5": 1.293,
+  "sci_median_of_recordings": 0.99172,
+  "cardiac_frac_median_of_recordings": 0.104219,
+  "note": "cardiac_frac = Welch power 0.8-1.8 Hz / power 0.01-min(fs/2,5) Hz per channel (None when fs <= 3.6 Hz); SCI = correlation of the two wavelengths band-passed 0.7-1.5 Hz per source-detector pair (raw/OD only)."
+ },
+ "layout_flags": [],
+ "layout_verdict": "CONSISTENT",
+ "plots": [
+  "channels_distribution.png",
+  "channels_quality.png",
+  "channels_sd_heatmap.png"
+ ]
+}

@@ -1,0 +1,57 @@
+{
+  "TaskName": "assr",
+  "SamplingFrequency": 50.0,
+  "NIRSChannelCount": 16,
+  "NIRSSourceOptodeCount": 8,
+  "NIRSDetectorOptodeCount": 2,
+  "RecordingDuration": 434.8,
+  "RecordingType": "continuous",
+  "Manufacturer": "Artinis Medical Systems",
+  "ManufacturersModelName": "OctaMon",
+  "FactsProvenance": {
+    "wavelengths": {
+      "Value": [
+        760.0,
+        850.0
+      ],
+      "Confidence": "stated",
+      "Source": "every source SNIRF /nirs/probe/wavelengths (232 files) and every NIRS *_channels.tsv wavelength_nominal column",
+      "Quote": "wavelengths: [760.0, 850.0]; wavelength_nominal: 760 and 850 nm across all 16 optical channels",
+      "Note": "verified across all 232 SNIRF recordings"
+    },
+    "sampling_frequency": {
+      "Value": 50.0,
+      "Confidence": "stated",
+      "Source": "every source *_nirs.json SamplingFrequency and every SNIRF /nirs/data1/time step (0.02 s)",
+      "Quote": "\"SamplingFrequency\": 50.0; time step 0.02 s (1 / 0.02 = 50.0 Hz) across all 232 SNIRF files"
+    },
+    "device": {
+      "Value": "Artinis OctaMon",
+      "Confidence": "stated",
+      "Source": "every source *_nirs.json Manufacturer / ManufacturersModelName / SoftwareVersions / CapManufacturersModelName",
+      "Quote": "\"Manufacturer\": \"Artinis Medical Systems\", \"ManufacturersModelName\": \"OctaMon\", \"SoftwareVersions\": \"OxySoft 3.2.72; oxysoft2matlab 1.89\", \"CapManufacturersModelName\": \"OctaMon neoprene headband\""
+    },
+    "channel_kinds": {
+      "Value": "raw continuous-wave light amplitude (SNIRF dataType 1, NIRSCWAMPLITUDE), 16 channels = 8 source-detector pairs x 2 wavelengths (760 and 850 nm); uncalibrated amplitude scale exported by oxysoft2matlab (units stated as a.u.)",
+      "Confidence": "stated",
+      "Source": "source SNIRF measurementList1..16 (dataType=1) and NIRS *_channels.tsv / *_channels.json",
+      "Quote": "NIRSCWAMPLITUDE ... Raw continuous-wave amplitude; 35-mm long-separation channel / 10-mm short-separation channel; \"a.u. denotes the uncalibrated amplitude scale exported by oxysoft2matlab because no physical unit was encoded.\""
+    },
+    "layout": {
+      "Value": "8 LED sources (S1-S4 in left frontal Group 1, S5-S8 in right frontal Group 2) and 2 photodiode detectors (D1 left frontal, D2 right frontal); 6 long-separation pairs at 35 mm (S1-D1, S2-D1, S3-D1, S5-D2, S7-D2, S8-D2) and 2 short-separation pairs at 10 mm (S4-D1, S6-D2), 2D template coordinates in cm",
+      "Confidence": "stated",
+      "Source": "source *_optodes.tsv, *_coordsystem.json, and NIRS *_channels.tsv",
+      "Quote": "Group 1 (S1-S4, D1) was placed on the left frontal side and Group 2 (S5-S8, D2) on the right frontal side; 35-mm long-separation channel (12 wavelength channels), 10-mm short-separation channel (4 wavelength channels: S4-D1 and S6-D2)"
+    }
+  },
+  "TaskDescription": "Passive ASSR-like auditory stimulation using simultaneous amplitude-modulated tones at participant-specific Low, Medium, or High intensity.",
+  "SoftwareVersions": "OxySoft 3.2.72; oxysoft2matlab 1.89",
+  "ShortChannelCount": 4,
+  "SourceType": "LED",
+  "DetectorType": "photodiode",
+  "CapManufacturer": "Artinis Medical Systems",
+  "CapManufacturersModelName": "OctaMon neoprene headband",
+  "NIRSPlacementScheme": "n/a",
+  "SoftwareFilters": "n/a",
+  "HardwareFilters": "n/a"
+}

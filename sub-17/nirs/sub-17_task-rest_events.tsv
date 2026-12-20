@@ -1,0 +1,16 @@
+onset	duration	trial_type	event_type	marker_index	source_marker	condition	relative_level_db
+11.380000000	0.000000000	rest_marker	technical_marker	1	s1	rest	n/a
+37.900000000	0.000000000	rest_marker	technical_marker	2	s1	rest	n/a
+63.460000000	0.000000000	rest_marker	technical_marker	3	s1	rest	n/a
+89.220000000	0.000000000	rest_marker	technical_marker	4	s1	rest	n/a
+117.800000000	0.000000000	rest_marker	technical_marker	5	s1	rest	n/a
+146.600000000	0.000000000	rest_marker	technical_marker	6	s1	rest	n/a
+175.700000000	0.000000000	rest_marker	technical_marker	7	s1	rest	n/a
+204.080000000	0.000000000	rest_marker	technical_marker	8	s1	rest	n/a
+231.920000000	0.000000000	rest_marker	technical_marker	9	s1	rest	n/a
+261.080000000	0.000000000	rest_marker	technical_marker	10	s1	rest	n/a
+288.240000000	0.000000000	rest_marker	technical_marker	11	s1	rest	n/a
+315.260000000	0.000000000	rest_marker	technical_marker	12	s1	rest	n/a
+341.440000000	0.000000000	rest_marker	technical_marker	13	s1	rest	n/a
+369.660000000	0.000000000	rest_marker	technical_marker	14	s1	rest	n/a
+398.260000000	0.000000000	rest_marker	technical_marker	15	s1	rest	n/a

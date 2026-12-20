@@ -1,0 +1,12 @@
+{
+  "id": "doi_10_25917_tvw4_am97",
+  "cid": "doi:10.25917/tvw4-am97",
+  "format": "snirf",
+  "n_selected": 232,
+  "n_ok": 232,
+  "n_fail": 0,
+  "subjects": 39,
+  "hours": 30.787,
+  "rt_all": true,
+  "converter_commit": "1723b7eb83"
+}

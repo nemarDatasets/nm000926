@@ -1,0 +1,26 @@
+{
+  "participant_id": {
+    "Description": "BIDS subject label (source code kept when it is a plain code; otherwise replaced by p### to avoid identifying names)"
+  },
+  "age": {
+    "Description": "Age of the participant at time of testing",
+    "Units": "years"
+  },
+  "sex": {
+    "Description": "Sex of the participant",
+    "Levels": {
+      "F": "female",
+      "M": "male",
+      "O": "other"
+    }
+  },
+  "hand": {
+    "Description": "hand as given in the source per-subject table or folder layout"
+  },
+  "weight": {
+    "Description": "weight as given in the source per-subject table or folder layout"
+  },
+  "height": {
+    "Description": "height as given in the source per-subject table or folder layout"
+  }
+}

@@ -1,0 +1,46 @@
+{
+ "id": "doi_10_25917_tvw4_am97",
+ "cid": "doi:10.25917/tvw4-am97",
+ "validator": {
+  "rc": 0,
+  "errors": 0,
+  "warnings": 2672,
+  "codes": {
+   "warning:SIDECAR_KEY_RECOMMENDED": 2320,
+   "warning:JSON_KEY_RECOMMENDED": 352
+  },
+  "schema": "1.2.7",
+  "validator": null
+ },
+ "roundtrip": {
+  "n": 232,
+  "ok": 232,
+  "data_exact": 232,
+  "n_times_ok": 232,
+  "time_equal": 232,
+  "mne_ok": 232
+ },
+ "events": {
+  "expected": 26048,
+  "tsv": 26048,
+  "src_stim_rows": 26048,
+  "duplicate_rows": 0,
+  "placeholder_rows": 0,
+  "from_source_events_tsv": 232,
+  "onsets_beyond_recording": 0,
+  "onset_unparsable": 0
+ },
+ "warnings": [],
+ "privacy": {
+  "n_files": 1015,
+  "findings": 0,
+  "kinds": {},
+  "tokens_checked": 0
+ },
+ "files": 1015,
+ "bytes": 857582114,
+ "subjects": 39,
+ "hours": 30.787,
+ "verdict": "GATE_OK",
+ "reasons": []
+}

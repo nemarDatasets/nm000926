@@ -1,0 +1,38 @@
+{
+  "Name": "Bimodal EEG–fNIRS Dataset for Objective Auditory Assessment Using ASSR-like and Frequent–Rare Cortical Auditory Paradigms",
+  "BIDSVersion": "1.10.0",
+  "DatasetType": "raw",
+  "License": "CC-BY-4.0",
+  "Authors": [
+    "Castañeda Gonzalez, Jhon Jairo",
+    "De Silva, Anjula",
+    "Bakhshayesh, Hanieh",
+    "Tan, Tele",
+    "Jayakody, Dona"
+  ],
+  "ReferencesAndLinks": [
+    "https://doi.org/10.25917/tvw4-am97",
+    "https://researchdata.edu.au/bimodal-eegfnirs-dataset-auditory-paradigms/4067385",
+    "https://doi.org/10.1109/JBHI.2026.3665889"
+  ],
+  "GeneratedBy": [
+    {
+      "Name": "fnirs_bids converter (ieeg-discovery-agent, scripts/fnirs_bids)",
+      "Version": "1723b7eb83",
+      "CodeURL": "https://github.com/nemarDatasets/nm000926/tree/main/code",
+      "Description": "Conversion of the public release to BIDS-NIRS"
+    }
+  ],
+  "SourceDatasets": [
+    {
+      "DOI": "10.25917/tvw4-am97",
+      "URL": "https://researchdata.edu.au/bimodal-eegfnirs-dataset-auditory-paradigms/4067385",
+      "Version": "2026"
+    }
+  ],
+  "HowToAcknowledge": "Please cite Castañeda Gonzalez, Jhon Jairo, De Silva, Anjula, Bakhshayesh, Hanieh, Tan, Tele, Jayakody, Dona. \"Bimodal EEG–fNIRS Dataset for Objective Auditory Assessment Using ASSR-like and Frequent–Rare Cortical Auditory Paradigms\". https://researchdata.edu.au/bimodal-eegfnirs-dataset-auditory-paradigms/4067385, and this NEMAR deposit.",
+  "Version": "1.0.15",
+  "EthicsApprovals": [
+    "Curtin University / Ear Science Institute Australia institutional approvals (specific HREC protocol number not stated in primary paper or Research Data Australia record). Quoted verbatim from primary open-access publication Castañeda et al. (2026), IEEE J. Biomed. Health Inform., doi:10.1109/JBHI.2026.3665889, Section III, p. 3: \"The dataset complies with ethical standards and institutional approvals.\""
+  ]
+}
