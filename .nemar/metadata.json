@@ -2,8 +2,8 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "Bimodal EEG–fNIRS Dataset for Objective Auditory Assessment Using ASSR-like and Frequent–Rare Cortical Auditory Paradigms",
-  "description": "A bimodal EEG-fNIRS dataset for objective auditory assessment, recorded from 39 participants during ASSR-like and frequent-rare cortical auditory paradigms plus rest. This BIDS-NIRS copy contains 232 raw continuous-wave SNIRF recordings acquired at 50 Hz with an Artinis OctaMon (760 and 850 nm). It has 16 optical channels, long- and short-separation, over bilateral frontal regions. It supports research on objective, intensity-dependent cortical auditory evoked responses.",
-  "methods_description": "fNIRS was recorded with an Artinis OctaMon system (8 LED sources, long 35 mm and short 10 mm separation channels, wavelengths 760 and 850 nm, 50 Hz) using a neoprene headband over the left and right frontal regions. Tasks were an ASSR-like paradigm with 15 s blocks, a frequent-rare auditory paradigm, and rest. Raw SNIRF samples were preserved unchanged in the BIDS conversion.",
+  "description": "A bimodal EEG–fNIRS dataset for objective auditory assessment, collected from 39 participants during ASSR-like and frequent–rare cortical auditory paradigms plus rest. This BIDS-NIRS copy contains 232 raw continuous-wave SNIRF recordings acquired with an Artinis OctaMon system at 760 and 850 nm and 50 Hz sampling, with long- and short-separation channels over bilateral frontal cortex. The EEG recordings are not included in this copy.",
+  "methods_description": "fNIRS was recorded with an Artinis OctaMon (OxySoft 3.2.72) at 50 Hz using 8 LED sources and 2 detectors in two frontal groups (left and right). Wavelengths were 760 and 850 nm, with 35 mm long-separation and 10 mm short-separation channels. Tasks were ASSR-like blocks of 15 s, a frequent–rare auditory paradigm, and rest. Conversion to BIDS-NIRS preserved all raw SNIRF signal samples.",
   "license": "CC-BY-4.0",
   "dataset_type": "raw",
   "authors": {
@@ -31,19 +31,16 @@
       "term": "EEG"
     },
     {
-      "term": "Evoked Potentials, Auditory",
-      "subject_scheme": "MeSH",
-      "scheme_uri": "https://id.nlm.nih.gov/mesh/",
-      "value_uri": "http://id.nlm.nih.gov/mesh/D005072"
+      "term": "auditory evoked potentials"
     },
     {
       "term": "auditory steady-state response"
     },
     {
-      "term": "frequent-rare oddball paradigm"
+      "term": "auditory assessment"
     },
     {
-      "term": "objective auditory assessment"
+      "term": "frequent-rare paradigm"
     }
   ],
   "related_identifiers": [
@@ -65,7 +62,7 @@
     {
       "identifier": "10.1109/JBHI.2026.3665889",
       "identifier_type": "DOI",
-      "relation_type": "IsDescribedBy"
+      "relation_type": "References"
     }
   ],
   "resource_type_general": "Dataset",
@@ -87,5 +84,5 @@
     ".txt",
     ".yml"
   ],
-  "source_hash": "a4fededbaac134f89e9566c25c775416136f0117077b1fb4862300e81f2da404"
+  "source_hash": "039b3057ca86dd110ae3a9d078b5a861039214afc2e7ccec5452f06a8ec43c83"
 }
