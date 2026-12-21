@@ -1,4 +1,4 @@
-"""Open-access paper PDF for a dataset deposit (enrich lane, dataset maintainer 5 Nov 2026 10:52 UTC).
+"""Open-access paper PDF for a dataset deposit (metadata enrichment, dataset maintainer 5 Nov 2026 10:52 UTC).
 
 For each dataset id: the top paper link of census/paper_links.csv with confidence confirmed or probable. Its OA locations
 are read from Europe PMC (REST core: license, PMCID) and OpenAlex (oa_locations: license, version, pdf_url). A PDF is
