@@ -2,8 +2,8 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "Bimodal EEG–fNIRS Dataset for Objective Auditory Assessment Using ASSR-like and Frequent–Rare Cortical Auditory Paradigms",
-  "description": "A bimodal EEG–fNIRS dataset for objective auditory assessment, recorded from 39 participants during ASSR-like and frequent–rare cortical auditory paradigms and a resting condition. This NEMAR copy provides the 232 fNIRS recordings (16 channels, 50 Hz, Artinis OctaMon, 760/850 nm) converted to BIDS-NIRS with SNIRF files, preserving all raw continuous-wave signal samples. The data support research on intensity-dependent cortical auditory evoked responses.",
-  "methods_description": "fNIRS was recorded with an Artinis OctaMon system (OxySoft) at 50 Hz using 8 LED sources and 2 detectors over left and right frontal regions. Both long-separation (35 mm) and short-separation (10 mm) channels were recorded at 760 and 850 nm. Tasks were ASSR-like blocks of 15 s, a frequent–rare auditory paradigm, and rest.",
+  "description": "This dataset provides functional near-infrared spectroscopy (fNIRS) recordings, acquired alongside EEG in the original release, from 39 participants for objective auditory assessment. It covers ASSR-like and frequent–rare cortical auditory paradigms plus resting-state recordings. It contains 232 SNIRF recordings from a 16-channel frontal optode layout, converted to BIDS-NIRS with all raw continuous-wave signal samples preserved.",
+  "methods_description": "fNIRS was recorded with an Artinis OctaMon device at 50 Hz using 760 and 850 nm wavelengths. The layout had left and right frontal optode groups with 16 optical channels plus 4 auxiliary channels. Tasks were ASSR-like blocks of 15 s, frequent–rare auditory paradigms, and rest. Source SNIRF files were converted to BIDS-NIRS without filtering or resampling.",
   "license": "CC-BY-4.0",
   "dataset_type": "raw",
   "authors": {
@@ -32,23 +32,23 @@
     },
     {
       "term": "Evoked Potentials, Auditory",
-      "subject_scheme": "MeSH"
-    },
-    {
-      "term": "Spectroscopy, Near-Infrared",
-      "subject_scheme": "MeSH"
+      "subject_scheme": "MeSH",
+      "scheme_uri": "https://id.nlm.nih.gov/mesh/",
+      "value_uri": "http://id.nlm.nih.gov/mesh/D005072"
     },
     {
       "term": "auditory steady-state response"
     },
     {
+      "term": "auditory assessment"
+    },
+    {
       "term": "frequent-rare paradigm"
     },
     {
-      "term": "hearing assessment"
-    },
-    {
-      "term": "BIDS-NIRS"
+      "term": "Spectroscopy, Near-Infrared",
+      "subject_scheme": "MeSH",
+      "value_uri": "http://id.nlm.nih.gov/mesh/D019265"
     }
   ],
   "related_identifiers": [
@@ -70,7 +70,7 @@
     {
       "identifier": "10.1109/JBHI.2026.3665889",
       "identifier_type": "DOI",
-      "relation_type": "IsDescribedBy"
+      "relation_type": "References"
     }
   ],
   "resource_type_general": "Dataset",
@@ -92,5 +92,5 @@
     ".txt",
     ".yml"
   ],
-  "source_hash": "739bd4c8f6dad324cbef89e6a23fc49089a550e76b8f7e22428f0a5c46199bf0"
+  "source_hash": "37c48be8d547fdabda1335f660c09ec4c5c78e23fa303c9f0954c955d7fc6eab"
 }
