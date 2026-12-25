@@ -1,6 +1,0 @@
-Repository record: Bimodal EEG–fNIRS Dataset for Objective Auditory Assessment Using ASSR-like and Frequent–Rare Cortical Auditory Paradigms
-DOI: https://doi.org/10.25917/tvw4-am97
-Journal / year: n/a 2026
-File: 10.25917_tvw4-am97.txt: plain text of the copy at https://api.datacite.org/dois/10.25917%2Ftvw4-am97 (n/a); spans flagged by the privacy screen replaced by "[screened]".
-Text licence: CC0 (https://creativecommons.org/publicdomain/zero/1.0/); redistribution allowed. Source of the licence statement: evidence workflow metadata record (licence_of_this_copy), retrieved 2026-11-08T15:38:40Z.
-Please cite the repository record; the licence terms above apply to these files.
