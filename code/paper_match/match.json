@@ -1,10 +1,10 @@
 {
- "nm": "nm000926",
+ "nm": "auditory-fnirs",
  "written_utc": "2026-11-08T16:58:48Z",
  "matched_against": {
-  "repo": "nemarDatasets/nm000926",
+  "repo": "nemarDatasets/auditory-fnirs",
   "branch": "main",
-  "sha": "31fd7df72a76f3738d14440232260578d420ff80",
+  "sha": "historical snapshot",
   "commit_date": "2026-11-06T02:28:10+00:00",
   "commit_subject": "1.0.1: add sourcedata/ (original release, 2460 files), code/ (conversion code 1723b7eb83, review, gate), code/qc/ (units, channels)",
   "cloned_utc": "2026-11-08T15:42:45Z",
@@ -16,12 +16,12 @@
   "title": "Bimodal EEG–fNIRS Dataset for Objective Auditory Assessment Using ASSR-like and Frequent–Rare Cortical Auditory Paradigms",
   "source_kind": "repository record (DataCite / repository API + attached release documents)",
   "source_url": "https://api.datacite.org/dois/10.25917%2Ftvw4-am97",
-  "indexed_text": "text/nm000926__9.txt",
+  "indexed_text": "text/auditory-fnirs__9.txt",
   "kind": "repository-record",
   "first_author": "Castañeda Gonzalez, Jhon Jairo",
   "year": 2026,
   "licence_of_this_copy": "DataCite metadata (CC0)",
-  "plain_text": "text/nm000926.txt",
+  "plain_text": "text/auditory-fnirs.txt",
   "meta": "text/metadata record"
  },
  "association": {
@@ -33,7 +33,7 @@
     "deposit": "ReferencesAndLinks https://doi.org/10.25917/tvw4-am97",
     "quote": "The curated dataset contains data from 39 participants",
     "location": "attached document dataset_readme.txt > dataset_readme.txt",
-    "source": "https://api.datacite.org/dois/10.25917%2Ftvw4-am97 [repository record (DataCite / repository API + attached release documents); paper doi:10.25917/tvw4-am97; attached document dataset_readme.txt > dataset_readme.txt, paragraph 14 of text/nm000926__9.txt]"
+    "source": "https://api.datacite.org/dois/10.25917%2Ftvw4-am97 [repository record (DataCite / repository API + attached release documents); paper doi:10.25917/tvw4-am97; attached document dataset_readme.txt > dataset_readme.txt, paragraph 14 of text/auditory-fnirs__9.txt]"
    },
    {
     "what": "N",
@@ -64,7 +64,7 @@
     "value": 39,
     "quote": "The curated dataset contains data from 39 participants",
     "location": "attached document dataset_readme.txt > dataset_readme.txt",
-    "source": "https://api.datacite.org/dois/10.25917%2Ftvw4-am97 [repository record (DataCite / repository API + attached release documents); paper doi:10.25917/tvw4-am97; attached document dataset_readme.txt > dataset_readme.txt, paragraph 14 of text/nm000926__9.txt]"
+    "source": "https://api.datacite.org/dois/10.25917%2Ftvw4-am97 [repository record (DataCite / repository API + attached release documents); paper doi:10.25917/tvw4-am97; attached document dataset_readme.txt > dataset_readme.txt, paragraph 14 of text/auditory-fnirs__9.txt]"
    },
    "verdict": "agree"
   },
@@ -75,7 +75,7 @@
     "value": "adults",
     "quote": "recordings acquired from normal-hearing adults as part of a research study",
     "location": "attached document dataset_readme.txt > dataset_readme.txt",
-    "source": "https://api.datacite.org/dois/10.25917%2Ftvw4-am97 [repository record (DataCite / repository API + attached release documents); paper doi:10.25917/tvw4-am97; attached document dataset_readme.txt > dataset_readme.txt, paragraph 12 of text/nm000926__9.txt]"
+    "source": "https://api.datacite.org/dois/10.25917%2Ftvw4-am97 [repository record (DataCite / repository API + attached release documents); paper doi:10.25917/tvw4-am97; attached document dataset_readme.txt > dataset_readme.txt, paragraph 12 of text/auditory-fnirs__9.txt]"
    },
    "verdict": "fill",
    "note": "normal-hearing adults"

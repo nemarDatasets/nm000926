@@ -1,6 +1,6 @@
 {
   "participant_id": {
-    "Description": "BIDS subject label (source code kept when it is a plain code; otherwise replaced by p### to avoid identifying names)"
+    "Description": "Pseudonymous participant label matching the BIDS directory."
   },
   "age": {
     "Description": "Age of the participant at time of testing",
@@ -15,12 +15,12 @@
     }
   },
   "hand": {
-    "Description": "hand as given in the source per-subject table or folder layout"
+    "Description": "Handedness (unavailable in the public source)."
   },
   "weight": {
-    "Description": "weight as given in the source per-subject table or folder layout"
+    "Description": "Body weight (unavailable in the public source)."
   },
   "height": {
-    "Description": "height as given in the source per-subject table or folder layout"
+    "Description": "Height (unavailable in the public source)."
   }
 }

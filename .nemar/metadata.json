@@ -2,8 +2,8 @@
   "version": "2.0",
   "pipeline_stage": "enriched",
   "title": "Bimodal EEG–fNIRS Dataset for Objective Auditory Assessment Using ASSR-like and Frequent–Rare Cortical Auditory Paradigms",
-  "description": "A bimodal EEG and functional near-infrared spectroscopy (fNIRS) dataset for objective auditory assessment, recorded from 39 participants during ASSR-like, frequent-rare cortical auditory, and resting-state tasks. This NEMAR copy provides 232 continuous-wave SNIRF fNIRS recordings converted to BIDS-NIRS, with 16 optical channels at 760 and 850 nm and 4 auxiliary channels per recording. The EEG recordings from the original release are not included in this copy. Event markers for the auditory blocks and frequent/rare stimuli are included.",
-  "methods_description": "fNIRS was recorded with an Artinis OctaMon device at 50 Hz using 760 and 850 nm wavelengths. Optodes were arranged in left and right frontal groups, giving 16 optical channels plus 4 auxiliary channels. Tasks were ASSR-like auditory stimulation in 15 s blocks, a frequent-rare auditory paradigm, and rest. The original SNIRF files were converted to BIDS-NIRS without filtering, resampling or rescaling.",
+  "description": "This raw fNIRS subset contains all 232 SNIRF recordings from 39 participants in the Curtin University auditory study. It covers ASSR-like stimulation, frequent–rare tones and rest. The 226 EEG recordings remain at the source.",
+  "methods_description": "The Artinis OctaMon sampled 16 continuous-wave amplitude channels at 50 Hz using 760 and 850 nm light. Four of the 16 channels have short source–detector separations. One auxiliary stream is stored separately in each SNIRF file.",
   "license": "CC-BY-4.0",
   "dataset_type": "raw",
   "authors": {
@@ -54,21 +54,6 @@
       "identifier": "10.25917/tvw4-am97",
       "identifier_type": "DOI",
       "relation_type": "IsDerivedFrom"
-    },
-    {
-      "identifier": "https://github.com/nemarDatasets/nm000926",
-      "identifier_type": "URL",
-      "relation_type": "IsDescribedBy"
-    },
-    {
-      "identifier": "https://nemar.org/dataset/nm000926",
-      "identifier_type": "URL",
-      "relation_type": "IsDescribedBy"
-    },
-    {
-      "identifier": "10.1109/JBHI.2026.3665889",
-      "identifier_type": "DOI",
-      "relation_type": "References"
     }
   ],
   "resource_type_general": "Dataset",

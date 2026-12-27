@@ -1,5 +1,12 @@
+1.0.20	2026-12-27
+	- Clarify which conversion scripts and quality reports are included. Distinguish DataCite metadata terms from Curtin’s recording licence.
+
+1.0.19	2026-12-26
+	- Document the August 2026 Curtin release, its licence notice and the fNIRS-only scope. Correct the channel inventory and remove an unverified ethics attribution.
+	- Replace SNIRF measurement dates and times with unknown, refresh NeuralReport and remove repository references from conversion materials.
+
 1.0.18	2026-12-20
-  - 2026-12-25 NEMAR admin edit: removed sourcedata/ (original source files); no recording, channel or event file changed.
+	- 2026-12-25 NEMAR admin edit: removed sourcedata/ (original source files); no recording, channel or event file changed.
 	- Cleaned the GeneratedBy converter name and aligned the README with the 20-channel per-recording Gate v3.0 count (16 optical plus 4 auxiliary/MISC channels).
 
 1.0.17	2026-12-20
@@ -11,64 +18,64 @@
 1.0.15	2026-12-20
 	- Removed custom-preamble root LICENSE file so License "CC-BY-4.0" in dataset_description.json stands cleanly; replaced hardcoded local paths in code/ with generic placeholders; renamed README to README.md with Directory layout; republished main from a clean single-commit history.
 
-1.0.14 2026-12-15
-  - Bumped version and updated CHANGES date to 2026-12-15.
+1.0.14	2026-12-15
+	- Bumped version and updated CHANGES date to 2026-12-15.
 
-1.0.13 2026-12-12
-  - Name is "Bimodal EEG–fNIRS Dataset for Objective Auditory Assessment Using ASSR-like and Frequent–Rare Cortical Auditory Paradigms"; pin SourceDatasets Version "2026" for doi:10.25917/tvw4-am97.
-  - Remove montage PNG images (eeg_montage.png, fnirs_montage.png), downloader marker DL_DONE, omitted historical file (sourcedata subject_map.tsv), and oversized omitted historical file (code review conv_validator.json) from HEAD, reconcile README and sourcedata/README, and add 4-file regular-Git derivatives/neuralreport/ via .gitattributes.
+1.0.13	2026-12-12
+	- Name is "Bimodal EEG–fNIRS Dataset for Objective Auditory Assessment Using ASSR-like and Frequent–Rare Cortical Auditory Paradigms"; pin SourceDatasets Version "2026" for doi:10.25917/tvw4-am97.
+	- Remove montage PNG images (eeg_montage.png, fnirs_montage.png), downloader marker DL_DONE, omitted historical file (sourcedata subject_map.tsv), and oversized omitted historical file (code review conv_validator.json) from HEAD, reconcile README and sourcedata/README, and add 4-file regular-Git derivatives/neuralreport/ via .gitattributes.
 
-1.0.12 2026-12-02
-  - Enrichment: SourceDatasets DOI bare.
-  - Enrichment: HowToAcknowledge citation.
-  - Enrichment: README citation section.
-  - Enrichment: README licence/ethics status.
-  - Enrichment: README at-a-glance.
-  - Enrichment: removed 3 doc/image files.
-  - Version in dataset_description.json set to 1.0.12 (was 1.0.11).
+1.0.12	2026-12-02
+	- Enrichment: SourceDatasets DOI bare.
+	- Enrichment: HowToAcknowledge citation.
+	- Enrichment: README citation section.
+	- Enrichment: README licence/ethics status.
+	- Enrichment: README at-a-glance.
+	- Enrichment: removed 3 doc/image files.
+	- Version in dataset_description.json set to 1.0.12 (was 1.0.11).
 
-1.0.11 2026-11-30
-  - README: clarified that no separate subject-code crosswalk table is included.
-  - sourcedata/README: heading no longer calls this copy private.
-  - No data file changed.
-  - Version in dataset_description.json set to 1.0.11 (was 1.0.10).
+1.0.11	2026-11-30
+	- README: clarified that no separate subject-code crosswalk table is included.
+	- sourcedata/README: heading no longer calls this copy private.
+	- No data file changed.
+	- Version in dataset_description.json set to 1.0.11 (was 1.0.10).
 
-1.0.10 2026-11-25
-  - Added verbatim institutional ethics compliance statement from primary open-access paper Castañeda et al. (2026, IEEE JBHI, doi:10.1109/JBHI.2026.3665889, Section III, p. 3) to EthicsApprovals and README Ethics section.
+1.0.10	2026-11-25
+	- Added verbatim institutional ethics compliance statement from primary open-access paper Castañeda et al. (2026, IEEE JBHI, doi:10.1109/JBHI.2026.3665889, Section III, p. 3) to EthicsApprovals and README Ethics section.
 
 1.0.9
-  - sourcedata/LICENCE-source.txt: removed the note that this copy is private and not a redistribution; the licence of the source permits redistribution
+	- sourcedata/LICENCE-source.txt: removed the note that this copy is private and not a redistribution; the licence of the source permits redistribution
 
 1.0.8
-  - Version 1.0.8 recorded in dataset_description.json; root LICENSE added (official CC-BY-4.0 text).
+	- Version 1.0.8 recorded in dataset_description.json; root LICENSE added (official CC-BY-4.0 text).
 
 1.0.7
-  - README: the 'private copy, not for publication' wording replaced; the licence of the source permits redistribution.
-  - dataset_description.json: GeneratedBy no longer describes the conversion as made for a private copy.
+	- README: the 'private copy, not for publication' wording replaced; the licence of the source permits redistribution.
+	- dataset_description.json: GeneratedBy no longer describes the conversion as made for a private copy.
 
 1.0.6
-  - Removed the outdated README note saying that original files are not included under sourcedata/; signal data were not changed
+	- Removed the outdated README note saying that original files are not included under sourcedata/; signal data were not changed
 
 1.0.5
-  - Name changed to "Frontal fNIRS during ASSR-like amplitude-modulated tones, frequent-rare tones and rest (Castañeda Gonzalez et al. 2026)" (was "Frontal fNIRS during ASSR-like tones, frequent-rare tones and rest (Castañeda Gonzalez et al. 2026)")
-  - GeneratedBy CodeURL now points to the conversion code kept in this deposit (code/); the previous URL did not resolve
+	- Name changed to "Frontal fNIRS during ASSR-like amplitude-modulated tones, frequent-rare tones and rest (Castañeda Gonzalez et al. 2026)" (was "Frontal fNIRS during ASSR-like tones, frequent-rare tones and rest (Castañeda Gonzalez et al. 2026)")
+	- GeneratedBy CodeURL now points to the conversion code kept in this deposit (code/); the previous URL did not resolve
 
 1.0.4
-  - Paper-match notes: internal tool names removed; no fact, value or verdict changed.
+	- Paper-match notes: internal tool names removed; no fact, value or verdict changed.
 
 1.0.3
-  - README Known issues: observed HbO scale after a Beer-Lambert conversion with the stored distances (no unit error found against the source; values unchanged).
+	- README Known issues: observed HbO scale after a Beer-Lambert conversion with the stored distances (no unit error found against the source; values unchanged).
 
 1.0.2
-  - Paper/report match: code/paper_match/ (match.json and MATCH.md record the deposit values, repository-record values, verdicts, quotations, and sources) and the README section "Paper and verification".
-  - sourcedata/paper/ added: 10.25917_tvw4-am97.txt, LICENSE.txt (CC0).
-  - code/facts.json: facts from the paper/report appended with their provenance.
+	- Paper/report match: code/paper_match/ (match.json and MATCH.md record the deposit values, repository-record values, verdicts, quotations, and sources) and the README section "Paper and verification".
+	- sourcedata/paper/ added: 10.25917_tvw4-am97.txt, LICENSE.txt (CC0).
+	- code/facts.json: facts from the paper/report appended with their provenance.
 
 1.0.1
-  - sourcedata/ added: the original release files exactly as downloaded (2460 files, 867,485,496 bytes; 0 left out by the privacy screen), with sha256/md5 manifest, repository checksum checks, licence and retrieval notes (sourcedata/README).
-  - code/ added: converter snapshot 1723b7eb83, dataset config, census inputs, run.sh, gate/QC scripts, review and gate reports.
-  - code/qc/ added: unit check OK; channel layout CONSISTENT, 154 outlier recordings.
-  - code/processing/ added: config.py (MNE-BIDS-Pipeline-style settings for this dataset) and fnirs_pipeline.py: one command (`python code/processing/fnirs_pipeline.py --config code/processing/config.py`) runs optical density, scalp-coupling index, TDDR, Beer-Lambert law, band-pass, epochs and evoked responses into derivatives/.
+	- sourcedata/ added: the original release files exactly as downloaded (2460 files, 867,485,496 bytes; 0 left out by the privacy screen), with sha256/md5 manifest, repository checksum checks, licence and retrieval notes (sourcedata/README).
+	- code/ added: converter snapshot 1723b7eb83, dataset config, census inputs, run.sh, gate/QC scripts, review and gate reports.
+	- code/qc/ added: unit check OK; channel layout CONSISTENT, 154 outlier recordings.
+	- code/processing/ added: config.py (MNE-BIDS-Pipeline-style settings for this dataset) and fnirs_pipeline.py: one command (`python code/processing/fnirs_pipeline.py --config code/processing/config.py`) runs optical density, scalp-coupling index, TDDR, Beer-Lambert law, band-pass, epochs and evoked responses into derivatives/.
 
 1.0.0
-  - Initial NEMAR copy.
+	- Initial NEMAR copy.
