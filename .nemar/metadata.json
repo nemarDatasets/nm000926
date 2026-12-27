@@ -2,8 +2,8 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "Bimodal EEG–fNIRS Dataset for Objective Auditory Assessment Using ASSR-like and Frequent–Rare Cortical Auditory Paradigms (fNIRS subset)",
-  "description": "This dataset provides raw fNIRS recordings from a bimodal EEG–fNIRS study of objective auditory assessment at Curtin University. It contains 232 SNIRF recordings from 39 participants, totalling about 30.8 hours, collected during ASSR-like amplitude-modulated tones, frequent–rare tone paradigms at several intensities, and a resting baseline. The fNIRS subset is converted to BIDS and includes event tables, channel quality annotations, and a light NeuralReport.",
-  "methods_description": "Frontal continuous-wave fNIRS was recorded with an Artinis OctaMon at 50 Hz, using 16 optical channels (including 4 short-separation channels) at 760 and 850 nm. Participants completed passive ASSR-like tasks at low, medium and high intensities, frequent–rare tone tasks at low and high intensities, and a resting baseline. Conversion to BIDS-NIRS retained the optical samples without filtering or rescaling.",
+  "description": "Raw fNIRS subset of a bimodal EEG–fNIRS auditory study from Curtin University, comprising 232 SNIRF recordings from 39 participants (about 30.8 hours). Participants completed ASSR-like amplitude-modulated tone, frequent–rare tone, and resting-baseline tasks at several stimulus intensities, intended for objective auditory assessment. Frontal continuous-wave fNIRS was recorded, including short-separation channels, and is provided in BIDS format with channel quality annotations.",
+  "methods_description": "Frontal continuous-wave fNIRS was recorded with an Artinis OctaMon at 50 Hz, using 16 optical channels (760 and 850 nm), four of them short-separation. Tasks were passive ASSR-like amplitude-modulated tones at low, medium and high intensities, frequent–rare tone blocks at low and high intensities, and a resting baseline. Optical samples were converted to SNIRF/BIDS without filtering or rescaling.",
   "license": "CC-BY-4.0",
   "dataset_type": "raw",
   "authors": {
@@ -28,16 +28,19 @@
       "term": "fNIRS"
     },
     {
+      "term": "EEG"
+    },
+    {
       "term": "Evoked Potentials, Auditory",
       "subject_scheme": "MeSH",
       "scheme_uri": "https://id.nlm.nih.gov/mesh/",
       "value_uri": "http://id.nlm.nih.gov/mesh/D005072"
     },
     {
-      "term": "auditory assessment"
+      "term": "auditory steady-state response"
     },
     {
-      "term": "auditory steady-state response"
+      "term": "auditory assessment"
     },
     {
       "term": "oddball paradigm"
@@ -84,5 +87,5 @@
     ".txt",
     ".yml"
   ],
-  "source_hash": "765300ca178922312561800b21b0a4c8ff07170813999829e0ff82a7ff3ddd78"
+  "source_hash": "829511bca34d010690b525bf0471fd3cad4787da758c339309426309eb79f2a8"
 }
