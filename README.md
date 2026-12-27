@@ -26,9 +26,15 @@ The Artinis OctaMon sampled frontal continuous-wave light amplitude at 50 Hz. Ea
 
 The conversion retained the optical samples at 50 Hz without filtering or rescaling. The SNIRF headers use pseudonymous labels and the value `unknown` for measurement date and time. The conversion scripts and historical quality checks are in `code/`. The light NeuralReport in `derivatives/neuralreport/` covers all 232 recordings.
 
-## Channels
+## Channel quality
 
-Each fNIRS recording contains 20 channels.
+Each recording has the 16 optical channels listed in its channel table. In 52 of the 232 recordings, from 16 participants, 88 channel rows are marked `bad`. The `status_description` column gives the reason:
+
+- `partial_flat_signal` (58 rows): the signal is constant for part of the recording.
+- `saturated_ceiling_or_floor` (27 rows): the signal stays at its highest or lowest value.
+- `flat_constant_signal` (3 rows): the signal is constant.
+
+All samples are kept.
 
 ## Ethics
 
