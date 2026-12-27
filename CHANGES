@@ -1,3 +1,6 @@
+1.0.22	2026-12-27
+  - Stated per-recording channel count (20 channels per recording) explicitly in README.md.
+
 1.0.21	2026-12-27
 	- Clarified dataset title to "Bimodal EEG–fNIRS Dataset for Objective Auditory Assessment Using ASSR-like and Frequent–Rare Cortical Auditory Paradigms (fNIRS subset)" (dataset contains only fNIRS recordings).
 1.0.20	2026-12-27

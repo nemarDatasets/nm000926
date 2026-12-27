@@ -39,3 +39,5 @@ All samples are kept.
 ## Ethics
 
 Castañeda et al. 2026, doi:10.1109/JBHI.2026.3665889, Section III, p. 3: "The dataset complies with ethical standards and institutional approvals."
+
+Each recording contains 20 channels per recording.
