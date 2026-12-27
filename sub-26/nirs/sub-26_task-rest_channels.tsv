@@ -1,17 +1,17 @@
-name	type	source	detector	wavelength_nominal	units	status	short_channel
-S1_D1 760	NIRSCWAMPLITUDE	S1	D1	760.0	a.u.	good	false
-S2_D1 760	NIRSCWAMPLITUDE	S2	D1	760.0	a.u.	good	false
-S3_D1 760	NIRSCWAMPLITUDE	S3	D1	760.0	a.u.	good	false
-S4_D1 760	NIRSCWAMPLITUDE	S4	D1	760.0	a.u.	good	true
-S5_D2 760	NIRSCWAMPLITUDE	S5	D2	760.0	a.u.	good	false
-S6_D2 760	NIRSCWAMPLITUDE	S6	D2	760.0	a.u.	good	true
-S7_D2 760	NIRSCWAMPLITUDE	S7	D2	760.0	a.u.	good	false
-S8_D2 760	NIRSCWAMPLITUDE	S8	D2	760.0	a.u.	good	false
-S1_D1 850	NIRSCWAMPLITUDE	S1	D1	850.0	a.u.	good	false
-S2_D1 850	NIRSCWAMPLITUDE	S2	D1	850.0	a.u.	good	false
-S3_D1 850	NIRSCWAMPLITUDE	S3	D1	850.0	a.u.	good	false
-S4_D1 850	NIRSCWAMPLITUDE	S4	D1	850.0	a.u.	good	true
-S5_D2 850	NIRSCWAMPLITUDE	S5	D2	850.0	a.u.	good	false
-S6_D2 850	NIRSCWAMPLITUDE	S6	D2	850.0	a.u.	good	true
-S7_D2 850	NIRSCWAMPLITUDE	S7	D2	850.0	a.u.	good	false
-S8_D2 850	NIRSCWAMPLITUDE	S8	D2	850.0	a.u.	good	false
+name	type	source	detector	wavelength_nominal	units	status	short_channel	status_description
+S1_D1 760	NIRSCWAMPLITUDE	S1	D1	760.0	a.u.	bad	false	partial_flat_signal
+S2_D1 760	NIRSCWAMPLITUDE	S2	D1	760.0	a.u.	bad	false	partial_flat_signal
+S3_D1 760	NIRSCWAMPLITUDE	S3	D1	760.0	a.u.	good	false	n/a
+S4_D1 760	NIRSCWAMPLITUDE	S4	D1	760.0	a.u.	good	true	n/a
+S5_D2 760	NIRSCWAMPLITUDE	S5	D2	760.0	a.u.	good	false	n/a
+S6_D2 760	NIRSCWAMPLITUDE	S6	D2	760.0	a.u.	good	true	n/a
+S7_D2 760	NIRSCWAMPLITUDE	S7	D2	760.0	a.u.	good	false	n/a
+S8_D2 760	NIRSCWAMPLITUDE	S8	D2	760.0	a.u.	good	false	n/a
+S1_D1 850	NIRSCWAMPLITUDE	S1	D1	850.0	a.u.	bad	false	partial_flat_signal
+S2_D1 850	NIRSCWAMPLITUDE	S2	D1	850.0	a.u.	bad	false	partial_flat_signal
+S3_D1 850	NIRSCWAMPLITUDE	S3	D1	850.0	a.u.	good	false	n/a
+S4_D1 850	NIRSCWAMPLITUDE	S4	D1	850.0	a.u.	good	true	n/a
+S5_D2 850	NIRSCWAMPLITUDE	S5	D2	850.0	a.u.	good	false	n/a
+S6_D2 850	NIRSCWAMPLITUDE	S6	D2	850.0	a.u.	good	true	n/a
+S7_D2 850	NIRSCWAMPLITUDE	S7	D2	850.0	a.u.	good	false	n/a
+S8_D2 850	NIRSCWAMPLITUDE	S8	D2	850.0	a.u.	good	false	n/a

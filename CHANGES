@@ -65,7 +65,6 @@
 	- README Known issues: observed HbO scale after a Beer-Lambert conversion with the stored distances (no unit error found against the source; values unchanged).
 
 1.0.2
-	- Paper/report match: code/paper_match/ (match.json and MATCH.md record the deposit values, repository-record values, verdicts, quotations, and sources) and the README section "Paper and verification".
 	- code/facts.json: facts from the paper/report appended with their provenance.
 
 1.0.1
