@@ -43,7 +43,7 @@
       "term": "oddball paradigm"
     },
     {
-      "term": "hearing assessment"
+      "term": "objective auditory assessment"
     }
   ],
   "related_identifiers": [
@@ -65,7 +65,7 @@
     {
       "identifier": "10.1109/JBHI.2026.3665889",
       "identifier_type": "DOI",
-      "relation_type": "References"
+      "relation_type": "IsDescribedBy"
     }
   ],
   "resource_type_general": "Dataset",
@@ -87,5 +87,5 @@
     ".txt",
     ".yml"
   ],
-  "source_hash": "baf0d7f0138d3bf86d1d0de3e2a3f9feb69b6a6676f285adbaffe11c716b5a77"
+  "source_hash": "b3e00e6fd8dc95971b7457161b2321ddcbdb68680345f71b182c4eb32951ee6e"
 }

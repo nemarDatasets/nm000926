@@ -1,6 +1,8 @@
 1.0.21	2026-12-27
 	- Clarified dataset title to "Bimodal EEG–fNIRS Dataset for Objective Auditory Assessment Using ASSR-like and Frequent–Rare Cortical Auditory Paradigms (fNIRS subset)" (dataset contains only fNIRS recordings).
 1.0.20	2026-12-27
+	- Marked 88 channel rows in 52 recordings as bad, with the reason in the channel tables, and described them in the README.
+	- README: corrected the number of channels per recording from 20 to 16. No recording or event file changed.
 	- Clarify which conversion scripts and quality reports are included. Distinguish DataCite metadata terms from Curtin’s recording licence.
 
 1.0.19	2026-12-26
