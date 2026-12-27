@@ -1,9 +1,9 @@
 {
   "version": "2.0",
-  "pipeline_stage": "enriched",
+  "pipeline_stage": "validated",
   "title": "Bimodal EEG–fNIRS Dataset for Objective Auditory Assessment Using ASSR-like and Frequent–Rare Cortical Auditory Paradigms",
-  "description": "This raw fNIRS subset contains all 232 SNIRF recordings from 39 participants in the Curtin University auditory study. It covers ASSR-like stimulation, frequent–rare tones and rest. The 226 EEG recordings remain at the source.",
-  "methods_description": "The Artinis OctaMon sampled 16 continuous-wave amplitude channels at 50 Hz using 760 and 850 nm light. Four of the 16 channels have short source–detector separations. One auxiliary stream is stored separately in each SNIRF file.",
+  "description": "A bimodal EEG–fNIRS dataset from the Curtin University auditory study, acquired for objective auditory assessment. It includes 39 participants performing ASSR-like passive amplitude-modulated tones, frequent–rare cortical auditory paradigms at different intensities, and a resting baseline. This BIDS copy contains the 232 raw fNIRS (SNIRF) recordings, about 30.8 hours in total, with event tables and channel metadata.",
+  "methods_description": "Frontal continuous-wave fNIRS was recorded with an Artinis OctaMon at 50 Hz. It had 16 optical channels at 760 and 850 nm, including four short-separation channels, plus one auxiliary stream. Tasks were ASSR-like passive amplitude-modulated tones at three intensities, frequent–rare tone paradigms at two intensities, and a resting baseline. Conversion to BIDS retained the optical samples without filtering or rescaling.",
   "license": "CC-BY-4.0",
   "dataset_type": "raw",
   "authors": {
@@ -28,7 +28,10 @@
       "term": "fNIRS"
     },
     {
-      "term": "near-infrared spectroscopy"
+      "term": "EEG"
+    },
+    {
+      "term": "auditory assessment"
     },
     {
       "term": "auditory steady-state response"
@@ -37,16 +40,9 @@
       "term": "oddball paradigm"
     },
     {
-      "term": "objective auditory assessment"
-    },
-    {
-      "term": "hearing"
-    },
-    {
-      "term": "EEG"
-    },
-    {
-      "term": "auditory evoked potentials"
+      "term": "Auditory Perception",
+      "subject_scheme": "MeSH",
+      "value_uri": "http://id.nlm.nih.gov/mesh/D001307"
     }
   ],
   "related_identifiers": [
@@ -54,6 +50,16 @@
       "identifier": "10.25917/tvw4-am97",
       "identifier_type": "DOI",
       "relation_type": "IsDerivedFrom"
+    },
+    {
+      "identifier": "https://github.com/nemarDatasets/nm000926",
+      "identifier_type": "URL",
+      "relation_type": "IsDescribedBy"
+    },
+    {
+      "identifier": "https://nemar.org/dataset/nm000926",
+      "identifier_type": "URL",
+      "relation_type": "IsDescribedBy"
     }
   ],
   "resource_type_general": "Dataset",
@@ -62,7 +68,7 @@
     "nirs"
   ],
   "sizes": [
-    "1.60 GB (1388 files)"
+    "924 MB (268 files)"
   ],
   "formats": [
     ".html",
@@ -75,5 +81,5 @@
     ".txt",
     ".yml"
   ],
-  "source_hash": "a4df63e1f178148e0a281a35b14756dec2e657d740e472e0a07ab75531cd7e6e"
+  "source_hash": "8642e84bf9170ba005ad9a2e683c37a24f1d6808b60ead2b415e5e21ca8b0784"
 }
