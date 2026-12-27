@@ -11,4 +11,4 @@ Automated signal quality and feasibility summary for `Bimodal EEG–fNIRS Datase
 - **Total Recording Duration**: 30.7870 hours
 - **Sampling Frequencies (Hz)**: 50.0
 - **Channel Counts**: {'min': 16, 'max': 16, 'median': 16.0, 'unique': [16]}
-- **Bad Channel Fraction**: 0.0008
+- **Bad Channel Fraction**: 0.0237

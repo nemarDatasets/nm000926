@@ -1,8 +1,8 @@
 {
   "qc_passed": true,
-  "generated_at": "2026-12-26T16:04:33+00:00",
-  "dataset_id": "auditory-fnirs",
-  "dataset_title": "Bimodal EEG–fNIRS Dataset for Objective Auditory Assessment Using ASSR-like and Frequent–Rare Cortical Auditory Paradigms",
+  "generated_at": "2026-12-27T15:14:25+00:00",
+  "dataset_id": "nm000926",
+  "dataset_title": "Bimodal EEG\u2013fNIRS Dataset for Objective Auditory Assessment Using ASSR-like and Frequent\u2013Rare Cortical Auditory Paradigms",
   "modality": "fnirs",
   "wrapper_class": "BidsFnirs",
   "tier": "light",
@@ -23,7 +23,7 @@
       16
     ]
   },
-  "bad_channel_fraction": 0.000808,
+  "bad_channel_fraction": 0.023707,
   "corrupt_recordings": 0,
   "all_nan_recordings": 0,
   "all_flatline_recordings": 0,
@@ -206,7 +206,7 @@
       "study": "BidsFnirs",
       "task": "Other",
       "device": "fNIRS",
-      "report": "bidsfnirs/bidsfnirs_light_20261226T160424Z_validation.html",
+      "report": "bidsfnirs/bidsfnirs_light_20261227T151301Z_validation.html",
       "snapshot_key": "bidsfnirs_light",
       "figures": {},
       "primary": null,
@@ -224,36 +224,36 @@
       ],
       "branches": [],
       "owned": {},
-      "cache_root": "10a98c84af36412f",
+      "cache_root": "b509351a64f45eab",
       "complete": true
     },
-    "generated_at": "2026-12-26T16:04:24+00:00",
-    "invocation_id": "0c73a754e187467d9b13d1eac43551ed",
+    "generated_at": "2026-12-27T15:13:01+00:00",
+    "invocation_id": "67c5d26e0bbd4d68871f5ed67032fc01",
     "effective_query": "subject_index < 3",
     "projection": null,
     "timings": {
       "schema": 0,
       "extractors": {},
       "sections": {
-        "verdict": 0.00048069655895233154,
-        "overview": 0.0015222281217575073,
-        "data_volume": 0.0062712132930755615,
-        "study_overview": 0.6717281937599182,
-        "sensor3d": 0.0005186945199966431,
-        "events": 0.04375079274177551,
-        "evoked": 4.976987838745117e-06,
-        "decoding": 3.084540367126465e-06,
-        "drop_grid": 4.544854164123535e-06,
-        "encoding": 3.606081008911133e-06,
-        "connectivity": 4.559755325317383e-06,
-        "config": 0.006868094205856323,
-        "runtime": 0.00020134449005126953
+        "verdict": 0.0001821070909500122,
+        "overview": 0.0004830211400985718,
+        "data_volume": 0.004416808485984802,
+        "study_overview": 0.778506338596344,
+        "sensor3d": 0.00016610324382781982,
+        "events": 0.03964093327522278,
+        "evoked": 2.8759241104125977e-06,
+        "decoding": 2.428889274597168e-06,
+        "drop_grid": 1.8328428268432617e-06,
+        "encoding": 1.952052116394043e-06,
+        "connectivity": 2.60770320892334e-06,
+        "config": 0.02741841971874237,
+        "runtime": 0.00013972818851470947
       },
       "subject_compute": {},
       "extractor_prepare": {},
       "cluster": null,
       "mode": "cached",
-      "recorded_at": "2026-12-26T16:04:24+00:00",
+      "recorded_at": "2026-12-27T15:13:01+00:00",
       "context": {
         "study": "BidsFnirs",
         "task": null,
@@ -261,19 +261,19 @@
         "cluster": "inline",
         "analysis": "77cf1e970aef43f976c35967c7c34b281ebb4adf1d9ff4cf2a113f71960fecb5"
       },
-      "total_s": 2.0053992718458176,
-      "accounted_s": 1.8298013359308243,
-      "overhead_s": 0.1755979359149933,
+      "total_s": 28.609408870339394,
+      "accounted_s": 22.93177020549774,
+      "overhead_s": 5.677638664841652,
       "phases": {
-        "events loading (Study.run)": 0.9105365723371506,
-        "events url map": 0.11369124054908752,
-        "figures build": 0.00225260853767395,
-        "verdict": 0.001171201467514038,
-        "report + figures": 0.8021497130393982
+        "events loading (Study.run)": 20.294509708881378,
+        "events url map": 0.10012584924697876,
+        "figures build": 0.0010389238595962524,
+        "verdict": 0.00037319958209991455,
+        "report + figures": 2.5357225239276886
       },
       "steps": {}
     },
-    "single_file_report": "bidsfnirs/bidsfnirs_light_20261226T160424Z_validation.single.html"
+    "single_file_report": "bidsfnirs/bidsfnirs_light_20261227T151301Z_validation.single.html"
   },
   "failures": []
 }
