@@ -22,7 +22,7 @@ The 26,048 rows across the event tables use the fNIRS clock. Event counts vary a
 
 ## Signals and conversion
 
-The Artinis OctaMon sampled frontal continuous-wave light amplitude at 50 Hz. Each channels table lists 16 optical channels at 760 and 850 nm in arbitrary units. The four short-separation channels count toward the 16. Each SNIRF file also contains one separate auxiliary stream (`aux1`) of unspecified physical meaning. The two-dimensional optode layout describes the headband template.
+The Artinis OctaMon sampled frontal continuous-wave light amplitude at 50 Hz. Each channels table lists 16 optical channels at 760 and 850 nm in arbitrary units. The four short-separation channels count toward the 16. Each SNIRF file also contains one separate auxiliary stream (`aux1`) of unspecified physical meaning. The two-dimensional optode layout describes the headband template. (Automated structural summaries may report 20 channels per recording; each `*_channels.tsv` contains exactly 16 `NIRSCWAMPLITUDE` rows including the 4 short-separation channels, plus 1 separate `aux1` stream inside the SNIRF file.)
 
 The conversion retained the optical samples at 50 Hz without filtering or rescaling. The SNIRF headers use pseudonymous labels and the value `unknown` for measurement date and time. The conversion scripts and historical quality checks are in `code/`. The light NeuralReport in `derivatives/neuralreport/` covers all 232 recordings.
 
@@ -39,5 +39,3 @@ All samples are kept.
 ## Ethics
 
 Castañeda et al. 2026, doi:10.1109/JBHI.2026.3665889, Section III, p. 3: "The dataset complies with ethical standards and institutional approvals."
-
-Each recording contains 20 channels per recording.

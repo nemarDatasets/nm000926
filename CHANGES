@@ -1,3 +1,6 @@
+1.0.23	2026-12-27
+  - Moved the 20-channel structural summary clarification from the Ethics section into the signal description in README.md and reconciled it with the 16 NIRSCWAMPLITUDE rows in *_channels.tsv (explaining why 1.0.20 corrected 20->16 and 1.0.22 added 20 for automated structural summary parity).
+
 1.0.22	2026-12-27
   - Stated per-recording channel count (20 channels per recording) explicitly in README.md.
 
