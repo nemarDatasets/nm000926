@@ -2,8 +2,8 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "Bimodal EEG–fNIRS Dataset for Objective Auditory Assessment Using ASSR-like and Frequent–Rare Cortical Auditory Paradigms (fNIRS subset)",
-  "description": "This dataset provides raw continuous-wave fNIRS recordings (232 SNIRF files from 39 participants, about 30.8 hours) acquired with an Artinis OctaMon system over the frontal cortex during auditory paradigms. Tasks include passive amplitude-modulated (ASSR-like) tones at three intensities, a frequent-rare tone paradigm at two intensities, and a resting baseline. It is the fNIRS subset of a bimodal EEG-fNIRS collection intended for objective auditory assessment, converted to BIDS with channel quality annotations and a NeuralReport.",
-  "methods_description": "Frontal continuous-wave fNIRS was recorded with an Artinis OctaMon at 50 Hz using 16 optical channels (including 4 short-separation channels) at 760 and 850 nm. Participants completed ASSR-like passive amplitude-modulated tone runs at low, medium and high intensity, frequent-rare tone blocks at low and high intensity, and a resting baseline. Optical samples were retained without filtering or rescaling.",
+  "description": "A raw fNIRS subset of a bimodal EEG–fNIRS auditory dataset collected at Curtin University, containing 232 SNIRF recordings from 39 participants (about 30.8 hours). Recordings cover ASSR-like amplitude-modulated tones, frequent–rare tone paradigms at several intensities, and a resting baseline, with the aim of supporting objective auditory assessment. The subset is converted to BIDS-NIRS and includes channel quality annotations and a light NeuralReport.",
+  "methods_description": "Frontal continuous-wave fNIRS was recorded with an Artinis OctaMon at 50 Hz, using 16 optical channels (including 4 short-separation channels) at 760 and 850 nm. Participants completed passive ASSR-like amplitude-modulated tone runs at low, medium and high intensities, frequent–rare tone blocks at low and high intensities, and a resting baseline. Optical samples were retained without filtering or rescaling during conversion to BIDS.",
   "license": "CC-BY-4.0",
   "dataset_type": "raw",
   "authors": {
@@ -31,16 +31,19 @@
       "term": "EEG"
     },
     {
-      "term": "auditory evoked responses"
+      "term": "Evoked Potentials, Auditory",
+      "subject_scheme": "MeSH",
+      "scheme_uri": "https://id.nlm.nih.gov/mesh/",
+      "value_uri": "http://id.nlm.nih.gov/mesh/D005072"
     },
     {
       "term": "auditory steady-state response"
     },
     {
-      "term": "oddball paradigm"
+      "term": "auditory assessment"
     },
     {
-      "term": "objective audiometry"
+      "term": "oddball paradigm"
     }
   ],
   "related_identifiers": [
@@ -71,7 +74,7 @@
     "nirs"
   ],
   "sizes": [
-    "1.59 GB (468 files)"
+    "815 MB (233 files)"
   ],
   "formats": [
     ".html",
@@ -84,5 +87,5 @@
     ".txt",
     ".yml"
   ],
-  "source_hash": "f43cad69793e6f296b08b897574603282cce04887cd01a005d1b3955d212cd46"
+  "source_hash": "5350f1d648a1299aff147a68d73b3ed314e37618a96d33a6ca2b268d9d6056dc"
 }
