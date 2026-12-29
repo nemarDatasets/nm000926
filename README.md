@@ -1,3 +1,5 @@
+[![DOI](https://img.shields.io/badge/DOI-10.82901%2Fnemar.nm000926-blue)](https://doi.org/10.82901/nemar.nm000926)
+
 # Bimodal EEG–fNIRS Dataset for Objective Auditory Assessment Using ASSR-like and Frequent–Rare Cortical Auditory Paradigms (fNIRS subset)
 
 This raw fNIRS subset contains all 232 SNIRF recordings from 39 participants in the Curtin University auditory study, totalling 30.787 hours. The source also distributes 226 EEG recordings. This copy omits EEG, source scan tables, montage images and the original distribution files. Six fNIRS recordings have no EEG counterpart at the source.
